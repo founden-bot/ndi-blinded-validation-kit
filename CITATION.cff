@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use Protocol NDI-BC-2026-01 or the NewScience 16-case blinded evaluation kit, please cite both the Zenodo archive and OSF pre-registration below."
+type: dataset
+title: "Pre-Registered Cross-Disciplinary Blinded Concordance Evaluation Kit for AI-Accelerated Scientific Discovery Verification (Protocol NDI-BC-2026-01)"
+authors:
+  - name: "NewScience Research (O-mega Enterprise, Inc.)"
+    website: "https://newscience.ac"
+    email: "hello@newscience.ac"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: "CC-BY-4.0"
+doi: "10.5281/zenodo.25804151"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25804151"
+    description: "Zenodo public archive (5 zero-leak protocol files)"
+  - type: doi
+    value: "10.17605/OSF.IO/9ER4V"
+    description: "OSF Registries public open-ended pre-registration"
+repository-code: "https://github.com/founden-bot/ndi-blinded-validation-kit"
+url: "https://newscience.ac/validation"
+keywords:
+  - ai-for-science
+  - metascience
+  - scientometrics
+  - scientific-discovery
+  - reproducibility
+  - citation-analysis
+  - blinded-evaluation
