@@ -1,6 +1,19 @@
 # NewScience Pre-Registered Blinded Concordance Evaluation Kit (`NDI-BC-2026-01`)
 
-This repository packet contains the public, zero-leak evaluation materials for **Protocol NDI-BC-2026-01**: an independent blinded concordance study testing whether structured multi-layer prior-work lineage and citing-literature audit dossiers improve scientific diligence over standard bibliographic search across 8 scientific disciplines.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25804151.svg)](https://doi.org/10.5281/zenodo.25804151)
+
+This repository contains the public, zero-leak evaluation materials for **Protocol NDI-BC-2026-01**: an independent blinded concordance study testing whether structured multi-layer prior-work lineage and citing-literature audit dossiers improve scientific diligence over standard bibliographic search across 8 AI-accelerated scientific disciplines.
+
+## Thin Method-Level Proof (NDI v2.2, N = 219 Multi-Discipline Benchmark)
+
+Across a 219-paper, 8-discipline benchmark evaluated under strict 5-fold cross-validation and leave-one-discipline-out (LODO) testing, decomposing full-text citing contexts into direct dedicated audits, collective multi-paper systematic audits, and independent operational validations achieved:
+
+- **All-219 out-of-fold AUROC:** `0.9881` (Pre-Retraction `0.9827`, Brier calibration error `0.0392`, top-10% and top-25% precision `100.0%`)
+- **8-Discipline LODO AUROC (unseen discipline):** `0.9789` (Math/Neuroscience/Physics `1.0000`, Materials `0.9907`, Biology `0.9850`, Climate `0.9744`, CS `0.9103`, Astrophysics `0.8958`)
+- **Citation-Matched 1:1 AUROC (N = 90):** `0.9689` (`+0.3422` AUROC over citation velocity, `p < 0.0001`)
+- **Disputed-AI (`N1`) false-positive rate @ 0.50:** `15.0%` (`3/20`, down from `35.0%` before full-text citing-stance decomposition)
+
+*Commercial IP Boundary:* This repository exposes only the public CC BY 4.0 evaluation protocol, blinded dossiers, and method-level summary metrics. Proprietary calibrated feature weights, scoring coefficients, and sealed answer keys remain strictly private (`O-mega Enterprise, Inc.`).
 
 ## Files Included
 
@@ -19,10 +32,12 @@ The sealed blinding key and ground-truth stratum labels are held privately prior
 
 `SHA-256: 01db7af88fe455a8893b9eb2ad059dea9872e4c6004b9330d90dfef3d3dae997`
 
-## How to Participate
+## Permanent Archive & Participation
 
-- **Interactive Browser Workbench:** `https://newscience.ac/validation`
-- **Methodology Overview:** `https://newscience.ac/methodology`
-- **Direct Research Inquiries / R&D Pilots:** `hello@newscience.ac`
+- **Permanent Zenodo DOI:** https://doi.org/10.5281/zenodo.25804151 (submitted to Zenodo Metascience, Research Integrity Resources, Science Governance & Scientometrics, and Scientometrics communities)
+- **Interactive Browser Workbench:** https://newscience.ac/validation
+- **Methodology Overview:** https://newscience.ac/methodology
+- **Python SDK & CLI:** `pip install newscience` (https://pypi.org/project/newscience/)
+- **Direct Research Inquiries / Institutional R&D Pilots:** hello@newscience.ac
 
 License: **CC BY 4.0** (evaluation protocol and public bibliographic provenance packet).
