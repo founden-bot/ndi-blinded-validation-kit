@@ -35,6 +35,7 @@ The sealed blinding key and ground-truth stratum labels are held privately prior
 ## Permanent Archive & Participation
 
 - **Permanent Zenodo DOI:** https://doi.org/10.5281/zenodo.25804151 (submitted to Zenodo Metascience, Research Integrity Resources, Science Governance & Scientometrics, and Scientometrics communities)
+- **OSF Public Open-Ended Pre-Registration DOI:** https://doi.org/10.17605/OSF.IO/9ER4V (https://osf.io/9er4v/)
 - **Interactive Browser Workbench:** https://newscience.ac/validation
 - **Methodology Overview:** https://newscience.ac/methodology
 - **Python SDK & CLI:** `pip install newscience` (https://pypi.org/project/newscience/)
