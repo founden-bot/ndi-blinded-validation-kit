@@ -42,3 +42,14 @@ The sealed blinding key and ground-truth stratum labels are held privately prior
 - **Direct Research Inquiries / Institutional R&D Pilots:** hello@newscience.ac
 
 License: **CC BY 4.0** (evaluation protocol and public bibliographic provenance packet).
+## Live Developer Interfaces (Zero-Leak Public Access)
+
+- **Official MCP Registry (Streamable HTTP, No Auth Required):**
+  - `ac.newscience/scientific-discovery-evaluator` (`v1.0.0`): `https://newscience.ac/api/mcp/scientific-discovery` (`evaluate_paper`, `search_discoveries`, `get_discovery_lineage`)
+  - `ac.newscience/clinical-evidence` (`v1.15.0`): `https://newscience.ac/api/mcp`
+- **Python Client (PyPI):** `pip install newscience` (`v0.2.0`, `https://pypi.org/project/newscience/`) with `evaluate_paper()`, `discoveries()`, `discovery()`, and CLI `newscience evaluate <DOI_OR_ARXIV>`
+- **REST API (OpenAPI 3.1):** `POST https://newscience.ac/api/v1/evaluate-paper`, `GET https://newscience.ac/api/v1/discoveries`
+- **NDI v2.5 Method-Level Validation Summary (Thin Proof, Zero Private Weights Exposed):**
+  - Strictly zero-LLM-memory Day-0 paper evaluation + decomposed full-text citing-stance audit across 8 scientific disciplines
+  - Blind 2025-2026 unseen Day-0 AUROC: **0.8381** (`+0.0406` lift, `p = 0.022`); Early T+1yr 8-discipline LODO AUROC: **0.9478**; Mature 8-discipline LODO AUROC: **0.9791**
+  - Empirically motivated by our N=219 blind de-identification audit showing frontier LLMs recognize **99.3% (136/137)** of scrubbed landmark papers from pretraining memory
