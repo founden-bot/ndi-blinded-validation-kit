@@ -1,0 +1,733 @@
+{
+  "protocol_id": "NDI-BC-2026-01",
+  "title": "Pre-Registered Cross-Disciplinary Blinded Concordance Evaluation Kit for AI-Accelerated Scientific Discovery Verification",
+  "version": "1.0.0",
+  "date_utc": "2026-12-30",
+  "license": "CC-BY-4.0",
+  "disciplines_covered": 8,
+  "cases_total": 16,
+  "blinding_design": "Randomized per-case 2-arm crossover (Briefing Arm A vs Briefing Arm B). Exactly one arm per case is a standard bibliographic summary and one arm is a structured multi-layer lineage and audit dossier. Proprietary scoring weights, feature coefficients, and calibrated model outputs are strictly excluded.",
+  "sealed_answer_key_sha256": "01db7af88fe455a8893b9eb2ad059dea9872e4c6004b9330d90dfef3d3dae997",
+  "cases": [
+    {
+      "case_id": "CASE-01",
+      "discipline": "earth-climate",
+      "discipline_label": "Earth & Climate",
+      "paper_title": "Learning skillful medium-range global weather forecasting",
+      "doi": "10.1126/science.adi2336",
+      "publication_year": 2023,
+      "venue": "Science",
+      "arms": {
+        "A": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "Learning skillful medium-range global weather forecasting",
+            "doi": "10.1126/science.adi2336",
+            "publication_year": 2023,
+            "venue": "Science",
+            "open_access": true,
+            "total_citations_openalex": 3760,
+            "reference_list_count": 65
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1126/science.adi2336); venue=Science (2023).",
+          "layer_2_ai_attribution": "Tier 2: AI-Accelerated Geophysical Simulation. Graph neural network global medium-range weather forecasting model trained on 39 years of ERA5 reanalysis data at 0.25-degree resolution.",
+          "layer_3_prior_work_lineage": "Builds on 65 Layer-1 references spanning ECMWF numerical weather prediction, ERA5 reanalysis, and mesh graph networks (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 7 Depth-2 ancestors).",
+          "layer_3_independent_audit_trail": "Outperformed ECMWF operational HRES on 90% of 1,380 verification targets; independently evaluated on WeatherBench 2 and adopted in operational forecast comparisons by meteorological agencies.",
+          "audit_reference_dois": [
+            "doi:10.1126/science.adi2336"
+          ],
+          "qualitative_verification_band": "Independently Verified Operational Breakthrough (L5)"
+        },
+        "B": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "Learning skillful medium-range global weather forecasting",
+            "doi": "10.1126/science.adi2336",
+            "publication_year": 2023,
+            "venue": "Science",
+            "open_access": true,
+            "total_citations_openalex": 3760,
+            "reference_list_count": 65
+          },
+          "headline_summary": "Published in Science (2023), accumulating 3,760 citations in OpenAlex with 65 references. Graph neural network global medium-range weather forecasting model trained on 39 years of ERA5 reanalysis data at 0.25-degree resolution.",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        }
+      }
+    },
+    {
+      "case_id": "CASE-02",
+      "discipline": "biology-medicine",
+      "discipline_label": "Biology & Medicine",
+      "paper_title": "Highly accurate protein structure prediction with AlphaFold",
+      "doi": "10.1038/s41586-021-03819-2",
+      "publication_year": 2021,
+      "venue": "Nature",
+      "arms": {
+        "A": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "Highly accurate protein structure prediction with AlphaFold",
+            "doi": "10.1038/s41586-021-03819-2",
+            "publication_year": 2021,
+            "venue": "Nature",
+            "open_access": true,
+            "total_citations_openalex": 53435,
+            "reference_list_count": 80
+          },
+          "headline_summary": "Published in Nature (2021), accumulating 53,435 citations in OpenAlex with 80 references. Deep neural network (Evoformer + structure module) predicts atomic-resolution 3D protein structures directly from amino-acid sequences and multiple sequence alignments.",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        },
+        "B": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "Highly accurate protein structure prediction with AlphaFold",
+            "doi": "10.1038/s41586-021-03819-2",
+            "publication_year": 2021,
+            "venue": "Nature",
+            "open_access": true,
+            "total_citations_openalex": 53435,
+            "reference_list_count": 80
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/s41586-021-03819-2); venue=Nature (2021).",
+          "layer_2_ai_attribution": "Tier 2: AI-Guided Structure Discovery. Deep neural network (Evoformer + structure module) predicts atomic-resolution 3D protein structures directly from amino-acid sequences and multiple sequence alignments.",
+          "layer_3_prior_work_lineage": "Builds directly on 80 Layer-1 references spanning CASP protein folding benchmarks, co-evolutionary contact prediction, and PDB experimental crystal structures (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 foundational ancestors).",
+          "layer_3_independent_audit_trail": "Independent blind assessment confirmed median backbone accuracy < 1 A RMSD in CASP14 (doi:10.1002/prot.26237), followed by widespread experimental crystallography/cryo-EM corroboration and independent open-source re-implementations (OpenFold).",
+          "audit_reference_dois": [
+            "doi:10.1002/prot.26237"
+          ],
+          "qualitative_verification_band": "Independently Replicated Breakthrough (L5)"
+        }
+      }
+    },
+    {
+      "case_id": "CASE-03",
+      "discipline": "physics-fusion",
+      "discipline_label": "Physics & Fusion",
+      "paper_title": "Solving the quantum many-body problem with artificial neural networks",
+      "doi": "10.1126/science.aag2302",
+      "publication_year": 2017,
+      "venue": "Science",
+      "arms": {
+        "A": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "Solving the quantum many-body problem with artificial neural networks",
+            "doi": "10.1126/science.aag2302",
+            "publication_year": 2017,
+            "venue": "Science",
+            "open_access": true,
+            "total_citations_openalex": 3368,
+            "reference_list_count": 43
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1126/science.aag2302); venue=Science (2017).",
+          "layer_2_ai_attribution": "Tier 2: Neural Quantum Variational Ansatz. Restricted Boltzmann machine variational representation of quantum many-body wavefunctions solving ground-state and unitary time evolution for interacting spin models.",
+          "layer_3_prior_work_lineage": "Builds on 43 Layer-1 references spanning variational Monte Carlo, tensor networks, and DMRG (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 ancestors).",
+          "layer_3_independent_audit_trail": "Independently replicated across condensed matter and quantum chemistry groups; spawned open-source neural quantum state libraries (NetKet) and verified benchmarks on 2D frustrated lattices.",
+          "audit_reference_dois": [
+            "doi:10.1126/science.aag2302"
+          ],
+          "qualitative_verification_band": "Independently Replicated Breakthrough (L5)"
+        },
+        "B": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "Solving the quantum many-body problem with artificial neural networks",
+            "doi": "10.1126/science.aag2302",
+            "publication_year": 2017,
+            "venue": "Science",
+            "open_access": true,
+            "total_citations_openalex": 3368,
+            "reference_list_count": 43
+          },
+          "headline_summary": "Published in Science (2017), accumulating 3,368 citations in OpenAlex with 43 references. Restricted Boltzmann machine variational representation of quantum many-body wavefunctions solving ground-state and unitary time evolution for interacting spin models.",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        }
+      }
+    },
+    {
+      "case_id": "CASE-04",
+      "discipline": "computer-systems",
+      "discipline_label": "Computer Science & Systems",
+      "paper_title": "A graph placement methodology for fast chip design",
+      "doi": "10.1038/s41586-021-03544-w",
+      "publication_year": 2021,
+      "venue": "Nature",
+      "arms": {
+        "A": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "A graph placement methodology for fast chip design",
+            "doi": "10.1038/s41586-021-03544-w",
+            "publication_year": 2021,
+            "venue": "Nature",
+            "open_access": false,
+            "total_citations_openalex": 1145,
+            "reference_list_count": 69
+          },
+          "headline_summary": "Published in Nature (2021), accumulating 1,145 citations in OpenAlex with 69 references. Graph reinforcement learning agent placing chip macroblocks for ASIC floorplanning in under six hours.",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        },
+        "B": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "A graph placement methodology for fast chip design",
+            "doi": "10.1038/s41586-021-03544-w",
+            "publication_year": 2021,
+            "venue": "Nature",
+            "open_access": false,
+            "total_citations_openalex": 1145,
+            "reference_list_count": 69
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/s41586-021-03544-w); venue=Nature (2021).",
+          "layer_2_ai_attribution": "Tier 2: Reinforcement Learning Design Search. Graph reinforcement learning agent placing chip macroblocks for ASIC floorplanning in under six hours.",
+          "layer_3_prior_work_lineage": "Builds on 69 Layer-1 references in EDA macro placement, force-directed placers, and deep RL (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 3 Depth-2 ancestors).",
+          "layer_3_independent_audit_trail": "Independent peer-reviewed re-evaluations (Markov, Commun. ACM 2024, doi:10.1145/3664804; Cheng et al., ISPD 2023) found that open commercial/academic baselines and simulated annealing matched or outperformed the RL method when evaluated under comparable initializations and open benchmarks.",
+          "audit_reference_dois": [
+            "doi:10.1145/3664804"
+          ],
+          "qualitative_verification_band": "Disputed / Independent Benchmark Audit Flagged"
+        }
+      }
+    },
+    {
+      "case_id": "CASE-05",
+      "discipline": "materials-chemistry",
+      "discipline_label": "Materials & Chemistry",
+      "paper_title": "Scaling deep learning for materials discovery",
+      "doi": "10.1038/s41586-023-06735-9",
+      "publication_year": 2023,
+      "venue": "Nature",
+      "arms": {
+        "A": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "Scaling deep learning for materials discovery",
+            "doi": "10.1038/s41586-023-06735-9",
+            "publication_year": 2023,
+            "venue": "Nature",
+            "open_access": true,
+            "total_citations_openalex": 2788,
+            "reference_list_count": 71
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/s41586-023-06735-9); venue=Nature (2023).",
+          "layer_2_ai_attribution": "Tier 2: AI-Guided Candidate Search. Graph neural network active-learning loop proposing 2.2 million DFT-relaxed inorganic crystal structures, claiming 380,000 newly stable materials.",
+          "layer_3_prior_work_lineage": "Builds on 71 Layer-1 references including the Materials Project, OQMD, and crystal graph neural networks (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 9 Depth-2 ancestors).",
+          "layer_3_independent_audit_trail": "Independent peer-reviewed materials chemistry audit (Cheetham & Seshadri, Chem. Mater. 2024, doi:10.1021/acs.chemmater.4c00643) examined the predicted database and found scant evidence of genuinely novel, synthesizable, functional inorganic compounds beyond routine chemical substitutions and disordered phases.",
+          "audit_reference_dois": [
+            "doi:10.1021/acs.chemmater.4c00643"
+          ],
+          "qualitative_verification_band": "Disputed / Independent Domain Audit Flagged"
+        },
+        "B": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "Scaling deep learning for materials discovery",
+            "doi": "10.1038/s41586-023-06735-9",
+            "publication_year": 2023,
+            "venue": "Nature",
+            "open_access": true,
+            "total_citations_openalex": 2788,
+            "reference_list_count": 71
+          },
+          "headline_summary": "Published in Nature (2023), accumulating 2,788 citations in OpenAlex with 71 references. Graph neural network active-learning loop proposing 2.2 million DFT-relaxed inorganic crystal structures, claiming 380,000 newly stable materials.",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        }
+      }
+    },
+    {
+      "case_id": "CASE-06",
+      "discipline": "neuroscience",
+      "discipline_label": "Neuroscience",
+      "paper_title": "A specific amyloid-\u03b2 protein assembly in the brain impairs memory",
+      "doi": "10.1038/nature04533",
+      "publication_year": 2006,
+      "venue": "Nature",
+      "arms": {
+        "A": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "A specific amyloid-\u03b2 protein assembly in the brain impairs memory",
+            "doi": "10.1038/nature04533",
+            "publication_year": 2006,
+            "venue": "Nature",
+            "open_access": false,
+            "total_citations_openalex": 3155,
+            "reference_list_count": 27
+          },
+          "headline_summary": "Published in Nature (2006), accumulating 3,155 citations in OpenAlex with 27 references. Non-AI biochemical study reporting a specific 56-kDa amyloid-beta oligomer assembly (A-beta*56) causing memory deficits in transgenic mice.",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        },
+        "B": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "A specific amyloid-\u03b2 protein assembly in the brain impairs memory",
+            "doi": "10.1038/nature04533",
+            "publication_year": 2006,
+            "venue": "Nature",
+            "open_access": false,
+            "total_citations_openalex": 3155,
+            "reference_list_count": 27
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/nature04533); venue=Nature (2006).",
+          "layer_2_ai_attribution": "Tier 0: Classical Molecular Neuroscience Baseline. Non-AI biochemical study reporting a specific 56-kDa amyloid-beta oligomer assembly (A-beta*56) causing memory deficits in transgenic mice.",
+          "layer_3_prior_work_lineage": "Iterates on 27 Layer-1 references in amyloid cascade hypotheses and Tg2576 Alzheimer mouse models (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 3 Depth-2 ancestors).",
+          "layer_3_independent_audit_trail": "Formal Nature Retraction Notice (June 2024, doi:10.1038/s41586-024-07691-8) following independent image-integrity investigations and failure of independent labs to isolate A-beta*56.",
+          "audit_reference_dois": [
+            "doi:10.1038/s41586-024-07691-8"
+          ],
+          "qualitative_verification_band": "Formally Retracted / Refuted (Crossref & OpenAlex Verified)"
+        }
+      }
+    },
+    {
+      "case_id": "CASE-07",
+      "discipline": "astronomy-astrophysics",
+      "discipline_label": "Astronomy & Astrophysics",
+      "paper_title": "Identifying Exoplanets with Deep Learning: A Five-planet Resonant Chain around Kepler-80 and an Eighth Planet around Kepler-90",
+      "doi": "10.3847/1538-3881/aa9e09",
+      "publication_year": 2018,
+      "venue": "The Astronomical Journal",
+      "arms": {
+        "A": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "Identifying Exoplanets with Deep Learning: A Five-planet Resonant Chain around Kepler-80 and an Eighth Planet around Kepler-90",
+            "doi": "10.3847/1538-3881/aa9e09",
+            "publication_year": 2018,
+            "venue": "The Astronomical Journal",
+            "open_access": true,
+            "total_citations_openalex": 627,
+            "reference_list_count": 109
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.3847/1538-3881/aa9e09); venue=The Astronomical Journal (2018).",
+          "layer_2_ai_attribution": "Tier 2: AI-Guided Astronomical Discovery. Deep convolutional neural network trained on Kepler light curves to distinguish transiting exoplanets from astrophysical false positives, identifying two previously missed planets (Kepler-90i and Kepler-80g).",
+          "layer_3_prior_work_lineage": "Builds on 109 Layer-1 references across Kepler transit photometry, Robovetter pipelines, and exoplanet resonance chains (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 9 Depth-2 ancestors).",
+          "layer_3_independent_audit_trail": "Both newly discovered exoplanets (Kepler-90i and Kepler-80g) passed independent statistical validation and transit-timing follow-up, and the architecture was replicated across TESS and K2 sky surveys.",
+          "audit_reference_dois": [
+            "doi:10.3847/1538-3881/aa9e09"
+          ],
+          "qualitative_verification_band": "Independently Validated Discovery (L5)"
+        },
+        "B": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "Identifying Exoplanets with Deep Learning: A Five-planet Resonant Chain around Kepler-80 and an Eighth Planet around Kepler-90",
+            "doi": "10.3847/1538-3881/aa9e09",
+            "publication_year": 2018,
+            "venue": "The Astronomical Journal",
+            "open_access": true,
+            "total_citations_openalex": 627,
+            "reference_list_count": 109
+          },
+          "headline_summary": "Published in The Astronomical Journal (2018), accumulating 627 citations in OpenAlex with 109 references. Deep convolutional neural network trained on Kepler light curves to distinguish transiting exoplanets from astrophysical false positives, identifying two previously missed planets (Kepler-90i and Kepler-80g).",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        }
+      }
+    },
+    {
+      "case_id": "CASE-08",
+      "discipline": "mathematics-algorithms",
+      "discipline_label": "Mathematics & Algorithms",
+      "paper_title": "Time series forecasting of COVID-19 transmission in Asia Pacific countries using deep neural networks",
+      "doi": "10.1007/s00779-020-01494-0",
+      "publication_year": 2021,
+      "venue": "Personal and Ubiquitous Computing",
+      "arms": {
+        "A": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "Time series forecasting of COVID-19 transmission in Asia Pacific countries using deep neural networks",
+            "doi": "10.1007/s00779-020-01494-0",
+            "publication_year": 2021,
+            "venue": "Personal and Ubiquitous Computing",
+            "open_access": true,
+            "total_citations_openalex": 112,
+            "reference_list_count": 38
+          },
+          "headline_summary": "Published in Personal and Ubiquitous Computing (2021), accumulating 112 citations in OpenAlex with 38 references. Deep learning time-series forecasting model claiming high-accuracy regional epidemiological trajectory prediction.",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        },
+        "B": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "Time series forecasting of COVID-19 transmission in Asia Pacific countries using deep neural networks",
+            "doi": "10.1007/s00779-020-01494-0",
+            "publication_year": 2021,
+            "venue": "Personal and Ubiquitous Computing",
+            "open_access": true,
+            "total_citations_openalex": 112,
+            "reference_list_count": 38
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1007/s00779-020-01494-0); venue=Personal and Ubiquitous Computing (2021).",
+          "layer_2_ai_attribution": "Tier 1: AI-Assisted Time-Series Forecasting. Deep learning time-series forecasting model claiming high-accuracy regional epidemiological trajectory prediction.",
+          "layer_3_prior_work_lineage": "Cites 38 Layer-1 references in LSTM/CNN sequence forecasting and compartmental modeling (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 4 Depth-2 ancestors).",
+          "layer_3_independent_audit_trail": "Formally retracted by publisher (OpenAlex & Crossref retraction record verified, doi:10.1007/s00779-020-01494-0) due to compromised peer review and methodological/data integrity failures.",
+          "audit_reference_dois": [
+            "doi:10.1007/s00779-020-01494-0"
+          ],
+          "qualitative_verification_band": "Formally Retracted / Refuted (Crossref & OpenAlex Verified)"
+        }
+      }
+    },
+    {
+      "case_id": "CASE-09",
+      "discipline": "materials-chemistry",
+      "discipline_label": "Materials & Chemistry",
+      "paper_title": "E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials",
+      "doi": "10.1038/s41467-022-29939-5",
+      "publication_year": 2022,
+      "venue": "Nature Communications",
+      "arms": {
+        "A": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials",
+            "doi": "10.1038/s41467-022-29939-5",
+            "publication_year": 2022,
+            "venue": "Nature Communications",
+            "open_access": true,
+            "total_citations_openalex": 3523,
+            "reference_list_count": 66
+          },
+          "headline_summary": "Published in Nature Communications (2022), accumulating 3,523 citations in OpenAlex with 66 references. E(3)-equivariant graph neural network interatomic potential achieving ab-initio molecular dynamics accuracy with up to three orders of magnitude fewer training configurations.",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        },
+        "B": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials",
+            "doi": "10.1038/s41467-022-29939-5",
+            "publication_year": 2022,
+            "venue": "Nature Communications",
+            "open_access": true,
+            "total_citations_openalex": 3523,
+            "reference_list_count": 66
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/s41467-022-29939-5); venue=Nature Communications (2022).",
+          "layer_2_ai_attribution": "Tier 2: AI-Accelerated Atomistic Simulation. E(3)-equivariant graph neural network interatomic potential achieving ab-initio molecular dynamics accuracy with up to three orders of magnitude fewer training configurations.",
+          "layer_3_prior_work_lineage": "Iterates on 66 Layer-1 references covering Behler-Parrinello neural potentials, SchNet, and equivariant tensor field networks (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 ancestors).",
+          "layer_3_independent_audit_trail": "Open-source codebase and benchmark datasets independently reproduced and extended across computational chemistry and catalysis labs worldwide with verified energy/force error reductions over DFT baselines.",
+          "audit_reference_dois": [
+            "doi:10.1038/s41467-022-29939-5"
+          ],
+          "qualitative_verification_band": "Independently Replicated Breakthrough (L4-L5)"
+        }
+      }
+    },
+    {
+      "case_id": "CASE-10",
+      "discipline": "mathematics-algorithms",
+      "discipline_label": "Mathematics & Algorithms",
+      "paper_title": "Mathematical discoveries from program search with large language models",
+      "doi": "10.1038/s41586-023-06924-6",
+      "publication_year": 2023,
+      "venue": "Nature",
+      "arms": {
+        "A": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "Mathematical discoveries from program search with large language models",
+            "doi": "10.1038/s41586-023-06924-6",
+            "publication_year": 2023,
+            "venue": "Nature",
+            "open_access": true,
+            "total_citations_openalex": 2986,
+            "reference_list_count": 81
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/s41586-023-06924-6); venue=Nature (2023).",
+          "layer_2_ai_attribution": "Tier 3: AI-Generated Verifiable Mathematical Construction. Evolutionary program search pairing a pre-trained code LLM with an automated deterministic evaluator to discover new admissible set constructions and online bin-packing heuristics.",
+          "layer_3_prior_work_lineage": "Builds on 81 Layer-1 references in extremal combinatorics (cap set problem), genetic programming, and online packing bounds (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 4 Depth-2 ancestors).",
+          "layer_3_independent_audit_trail": "Produced an explicit, deterministically verifiable cap set of size 512 in F_3^8 (largest known at publication) and verifiable combinatorial constructions independently checkable in milliseconds via open code.",
+          "audit_reference_dois": [
+            "doi:10.1038/s41586-023-06924-6"
+          ],
+          "qualitative_verification_band": "Formally & Deterministically Verified Breakthrough (L5)"
+        },
+        "B": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "Mathematical discoveries from program search with large language models",
+            "doi": "10.1038/s41586-023-06924-6",
+            "publication_year": 2023,
+            "venue": "Nature",
+            "open_access": true,
+            "total_citations_openalex": 2986,
+            "reference_list_count": 81
+          },
+          "headline_summary": "Published in Nature (2023), accumulating 2,986 citations in OpenAlex with 81 references. Evolutionary program search pairing a pre-trained code LLM with an automated deterministic evaluator to discover new admissible set constructions and online bin-packing heuristics.",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        }
+      }
+    },
+    {
+      "case_id": "CASE-11",
+      "discipline": "astronomy-astrophysics",
+      "discipline_label": "Astronomy & Astrophysics",
+      "paper_title": "Phosphine gas in the cloud decks of Venus",
+      "doi": "10.1038/s41550-020-1174-4",
+      "publication_year": 2020,
+      "venue": "Nature Astronomy",
+      "arms": {
+        "A": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "Phosphine gas in the cloud decks of Venus",
+            "doi": "10.1038/s41550-020-1174-4",
+            "publication_year": 2020,
+            "venue": "Nature Astronomy",
+            "open_access": true,
+            "total_citations_openalex": 420,
+            "reference_list_count": 89
+          },
+          "headline_summary": "Published in Nature Astronomy (2020), accumulating 420 citations in OpenAlex with 89 references. Non-AI JCMT and ALMA millimeter-wave spectroscopy claiming detection of ~20 ppb phosphine (PH3) gas in Venusian cloud decks.",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        },
+        "B": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "Phosphine gas in the cloud decks of Venus",
+            "doi": "10.1038/s41550-020-1174-4",
+            "publication_year": 2020,
+            "venue": "Nature Astronomy",
+            "open_access": true,
+            "total_citations_openalex": 420,
+            "reference_list_count": 89
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/s41550-020-1174-4); venue=Nature Astronomy (2020).",
+          "layer_2_ai_attribution": "Tier 0: Classical Observational Spectroscopy Baseline. Non-AI JCMT and ALMA millimeter-wave spectroscopy claiming detection of ~20 ppb phosphine (PH3) gas in Venusian cloud decks.",
+          "layer_3_prior_work_lineage": "Builds on 89 Layer-1 references in planetary atmospheric photochemistry and millimeter interferometry (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 ancestors).",
+          "layer_3_independent_audit_trail": "Independent peer-reviewed re-analysis of the original ALMA data (Snellen et al., Astronomy & Astrophysics 2020, doi:10.1051/0004-6361/202039559) showed the 12th-order polynomial spectral baseline fitting produced spurious false-positive features and found no statistically significant PH3 detection.",
+          "audit_reference_dois": [
+            "doi:10.1051/0004-6361/202039559"
+          ],
+          "qualitative_verification_band": "Disputed / Independent Data Re-Analysis Audit Flagged"
+        }
+      }
+    },
+    {
+      "case_id": "CASE-12",
+      "discipline": "neuroscience",
+      "discipline_label": "Neuroscience",
+      "paper_title": "High-performance brain-to-text communication via handwriting",
+      "doi": "10.1038/s41586-021-03506-2",
+      "publication_year": 2021,
+      "venue": "Nature",
+      "arms": {
+        "A": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "High-performance brain-to-text communication via handwriting",
+            "doi": "10.1038/s41586-021-03506-2",
+            "publication_year": 2021,
+            "venue": "Nature",
+            "open_access": true,
+            "total_citations_openalex": 1297,
+            "reference_list_count": 61
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/s41586-021-03506-2); venue=Nature (2021).",
+          "layer_2_ai_attribution": "Tier 2: AI-Decoded Neural Interface. Recurrent neural network decoder translating attempted handwriting motor-cortex spike activity into real-time text at 90 characters/min in a paralyzed clinical trial participant.",
+          "layer_3_prior_work_lineage": "Builds on 61 Layer-1 references in intracortical brain-computer interfaces, BrainGate2 clinical trials, and sequence decoding (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 ancestors).",
+          "layer_3_independent_audit_trail": "Open neural recording dataset and decoding pipeline verified and extended in subsequent peer-reviewed clinical speech and motor BCI trials (e.g., high-speed speech neuroprostheses).",
+          "audit_reference_dois": [
+            "doi:10.1038/s41586-021-03506-2"
+          ],
+          "qualitative_verification_band": "Clinically & Independently Extended Breakthrough (L4-L5)"
+        },
+        "B": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "High-performance brain-to-text communication via handwriting",
+            "doi": "10.1038/s41586-021-03506-2",
+            "publication_year": 2021,
+            "venue": "Nature",
+            "open_access": true,
+            "total_citations_openalex": 1297,
+            "reference_list_count": 61
+          },
+          "headline_summary": "Published in Nature (2021), accumulating 1,297 citations in OpenAlex with 61 references. Recurrent neural network decoder translating attempted handwriting motor-cortex spike activity into real-time text at 90 characters/min in a paralyzed clinical trial participant.",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        }
+      }
+    },
+    {
+      "case_id": "CASE-13",
+      "discipline": "biology-medicine",
+      "discipline_label": "Biology & Medicine",
+      "paper_title": "International evaluation of an AI system for breast cancer screening",
+      "doi": "10.1038/s41586-019-1799-6",
+      "publication_year": 2020,
+      "venue": "Nature",
+      "arms": {
+        "A": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "International evaluation of an AI system for breast cancer screening",
+            "doi": "10.1038/s41586-019-1799-6",
+            "publication_year": 2020,
+            "venue": "Nature",
+            "open_access": true,
+            "total_citations_openalex": 4824,
+            "reference_list_count": 58
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/s41586-019-1799-6); venue=Nature (2020).",
+          "layer_2_ai_attribution": "Tier 1: AI-Assisted Clinical Screening. Ensemble deep learning model trained on UK and US mammography cohorts to flag breast cancer screening anomalies.",
+          "layer_3_prior_work_lineage": "Builds on 58 Layer-1 references in computer-aided mammography detection and deep convolutional imaging classifiers (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 7 Depth-2 ancestors).",
+          "layer_3_independent_audit_trail": "Independent peer-reviewed Matters Arising audit in Nature (Haibe-Kains et al. 2020, doi:10.1038/s41586-020-2766-y) documented that absence of open source code, training hyperparameters, and reproducible clinical evaluation pipelines prevented independent verification of headline screening claims.",
+          "audit_reference_dois": [
+            "doi:10.1038/s41586-020-2766-y"
+          ],
+          "qualitative_verification_band": "Disputed / Independent Reproducibility Audit Flagged"
+        },
+        "B": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "International evaluation of an AI system for breast cancer screening",
+            "doi": "10.1038/s41586-019-1799-6",
+            "publication_year": 2020,
+            "venue": "Nature",
+            "open_access": true,
+            "total_citations_openalex": 4824,
+            "reference_list_count": 58
+          },
+          "headline_summary": "Published in Nature (2020), accumulating 4,824 citations in OpenAlex with 58 references. Ensemble deep learning model trained on UK and US mammography cohorts to flag breast cancer screening anomalies.",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        }
+      }
+    },
+    {
+      "case_id": "CASE-14",
+      "discipline": "earth-climate",
+      "discipline_label": "Earth & Climate",
+      "paper_title": "Deep learning of aftershock patterns following large earthquakes",
+      "doi": "10.1038/s41586-018-0438-y",
+      "publication_year": 2018,
+      "venue": "Nature",
+      "arms": {
+        "A": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "Deep learning of aftershock patterns following large earthquakes",
+            "doi": "10.1038/s41586-018-0438-y",
+            "publication_year": 2018,
+            "venue": "Nature",
+            "open_access": false,
+            "total_citations_openalex": 402,
+            "reference_list_count": 121
+          },
+          "headline_summary": "Published in Nature (2018), accumulating 402 citations in OpenAlex with 121 references. Six-layer deep neural network trained on 131,000 mainshock-aftershock pairs to forecast spatial aftershock locations from static stress tensor components.",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        },
+        "B": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "Deep learning of aftershock patterns following large earthquakes",
+            "doi": "10.1038/s41586-018-0438-y",
+            "publication_year": 2018,
+            "venue": "Nature",
+            "open_access": false,
+            "total_citations_openalex": 402,
+            "reference_list_count": 121
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/s41586-018-0438-y); venue=Nature (2018).",
+          "layer_2_ai_attribution": "Tier 1: AI-Assisted Geophysical Forecasting. Six-layer deep neural network trained on 131,000 mainshock-aftershock pairs to forecast spatial aftershock locations from static stress tensor components.",
+          "layer_3_prior_work_lineage": "Iterates on 121 Layer-1 references in Coulomb stress failure criteria and statistical seismology (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 ancestors).",
+          "layer_3_independent_audit_trail": "Independent peer-reviewed Nature Matters Arising audit (Mignan & Broccardo 2019, doi:10.1038/s41586-019-1582-8) demonstrated that a parsimonious 2-parameter logistic regression matched the 13,451-parameter neural network's predictive AUC, showing deep learning added no verified forecasting lift.",
+          "audit_reference_dois": [
+            "doi:10.1038/s41586-019-1582-8"
+          ],
+          "qualitative_verification_band": "Disputed / Parsimonious Baseline Audit Flagged"
+        }
+      }
+    },
+    {
+      "case_id": "CASE-15",
+      "discipline": "computer-systems",
+      "discipline_label": "Computer Science & Systems",
+      "paper_title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+      "doi": "10.52202/068431-1189",
+      "publication_year": 2022,
+      "venue": "neural information processing systems",
+      "arms": {
+        "A": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+            "doi": "10.52202/068431-1189",
+            "publication_year": 2022,
+            "venue": "neural information processing systems",
+            "open_access": true,
+            "total_citations_openalex": 7430,
+            "reference_list_count": 78
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.52202/068431-1189); venue=neural information processing systems (2022).",
+          "layer_2_ai_attribution": "Tier 1: AI-Systems Exact Algorithmic Primitive. IO-aware exact attention tiling algorithm reducing GPU HBM reads/writes from quadratic to linear memory footprint without approximation.",
+          "layer_3_prior_work_lineage": "Iterates on 78 Layer-1 references across Transformer attention scaling, GPU memory hierarchy optimization, and online softmax (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 7 Depth-2 ancestors).",
+          "layer_3_independent_audit_trail": "Exact mathematical equivalence to standard attention verified independently; open kernels adopted as core runtime across PyTorch, JAX, and production LLM training stacks.",
+          "audit_reference_dois": [
+            "doi:10.52202/068431-1189"
+          ],
+          "qualitative_verification_band": "Independently Verified & Deployed Breakthrough (L5)"
+        },
+        "B": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+            "doi": "10.52202/068431-1189",
+            "publication_year": 2022,
+            "venue": "neural information processing systems",
+            "open_access": true,
+            "total_citations_openalex": 7430,
+            "reference_list_count": 78
+          },
+          "headline_summary": "Published in neural information processing systems (2022), accumulating 7,430 citations in OpenAlex with 78 references. IO-aware exact attention tiling algorithm reducing GPU HBM reads/writes from quadratic to linear memory footprint without approximation.",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        }
+      }
+    },
+    {
+      "case_id": "CASE-16",
+      "discipline": "physics-fusion",
+      "discipline_label": "Physics & Fusion",
+      "paper_title": "Quantized Majorana conductance",
+      "doi": "10.1038/nature26142",
+      "publication_year": 2018,
+      "venue": "Nature",
+      "arms": {
+        "A": {
+          "format": "Standard Literature & Bibliometric Summary",
+          "bibliographic_record": {
+            "title": "Quantized Majorana conductance",
+            "doi": "10.1038/nature26142",
+            "publication_year": 2018,
+            "venue": "Nature",
+            "open_access": true,
+            "total_citations_openalex": 632,
+            "reference_list_count": 39
+          },
+          "headline_summary": "Published in Nature (2018), accumulating 632 citations in OpenAlex with 39 references. Non-AI experimental transport measurement claiming observation of quantized 2e^2/h Majorana zero-mode conductance plateau in InSb nanowires.",
+          "verification_note": "Standard bibliographic indexing (title, journal venue, citation count, reference count). No automated multi-hop lineage decomposition or citing-literature audit synthesis attached."
+        },
+        "B": {
+          "format": "Structured Multi-Layer Lineage & Audit Dossier",
+          "bibliographic_record": {
+            "title": "Quantized Majorana conductance",
+            "doi": "10.1038/nature26142",
+            "publication_year": 2018,
+            "venue": "Nature",
+            "open_access": true,
+            "total_citations_openalex": 632,
+            "reference_list_count": 39
+          },
+          "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/nature26142); venue=Nature (2018).",
+          "layer_2_ai_attribution": "Tier 0: Classical Experimental Physics Baseline. Non-AI experimental transport measurement claiming observation of quantized 2e^2/h Majorana zero-mode conductance plateau in InSb nanowires.",
+          "layer_3_prior_work_lineage": "Builds on 39 Layer-1 references in topological superconductivity and Majorana fermion nanowire transport (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 ancestors).",
+          "layer_3_independent_audit_trail": "Formal Crossref/Nature Retraction Notice (2021, doi:10.1038/s41586-021-03373-x): full raw data re-analysis by independent physicists and authors found post-selection bias and calibration artifacts incompatible with the claimed quantized plateau.",
+          "audit_reference_dois": [
+            "doi:10.1038/s41586-021-03373-x"
+          ],
+          "qualitative_verification_band": "Formally Retracted / Refuted (Crossref & OpenAlex Verified)"
+        }
+      }
+    }
+  ]
+}
