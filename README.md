@@ -64,3 +64,9 @@ Three thin, zero-leak vertical proof dossiers (house-styled PDF + Markdown, `ver
 - **Biology, Pharma & Clinical R&D:** [Markdown](./dossiers/NewScience_NDI_v252_Biology_Pharma_RD_Dossier.md) | [PDF](./dossiers/NewScience_NDI_v252_Biology_Pharma_RD_Dossier.pdf)
 - **Materials, Chemistry & Energy R&D:** [Markdown](./dossiers/NewScience_NDI_v252_Materials_Chemistry_Energy_RD_Dossier.md) | [PDF](./dossiers/NewScience_NDI_v252_Materials_Chemistry_Energy_RD_Dossier.pdf)
 - **Frontier Deep-Tech VC & Grant Diligence:** [Markdown](./dossiers/NewScience_NDI_v252_Frontier_DeepTech_VC_Diligence_Dossier.md) | [PDF](./dossiers/NewScience_NDI_v252_Frontier_DeepTech_VC_Diligence_Dossier.pdf)
+
+## NDI v2.5.3 Portfolio Due-Diligence & Anti-Phantom Retraction Watch Pack
+
+Audit multi-paper bibliographies (DOIs, arXiv IDs, or BibTeX) against **65,887 Crossref Retraction Watch DOIs** (`doi:10.13003/c23rw1d9`) with NDI v2.5.3's Anti-Phantom Guard (`0/423` breakthrough false positives, `12/12` true retracted/EoC foundation catches):
+- **Reproducible Sample Pack & Commands:** [`portfolio-diligence/PORTFOLIO_DILIGENCE_SAMPLE_PACK.md`](./portfolio-diligence/PORTFOLIO_DILIGENCE_SAMPLE_PACK.md) | [`sample_portfolio.bib`](./portfolio-diligence/sample_portfolio.bib)
+- **Live Interfaces:** Web UI (`https://newscience.ac/discoveries` -> Portfolio audit tab), REST `POST https://newscience.ac/api/v1/evaluate-portfolio`, Python `pip install -U newscience` (`v0.3.0`, `newscience portfolio --bibtex sample_portfolio.bib`), Official MCP `ac.newscience/scientific-discovery-evaluator` (`evaluate_portfolio`).
