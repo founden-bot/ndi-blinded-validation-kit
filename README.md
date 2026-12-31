@@ -55,3 +55,12 @@ License: **CC BY 4.0** (evaluation protocol and public bibliographic provenance 
   - Strictly zero-LLM-memory Day-0 paper evaluation + decomposed full-text citing-stance audit across 8 scientific disciplines
   - Blind 2025-2026 unseen Day-0 AUROC: **0.8381** (`+0.0406` lift, `p = 0.022`); Early T+1yr 8-discipline LODO AUROC: **0.9478**; Mature 8-discipline LODO AUROC: **0.9791**
   - Empirically motivated by our N=219 blind de-identification audit showing frontier LLMs recognize **99.3% (136/137)** of scrubbed landmark papers from pretraining memory
+
+## NDI v2.5.2 Commercial R&D Proof Dossiers (Dec 31, 2026)
+
+On December 31, 2026, NewScience verified **NDI v2.5.2** on strictly unseen 8-discipline out-of-sample benchmarks (`N = 261`, zero training overlap): **0.8599 combined OOS AUROC** (`+0.0765`, `p < 0.0001`, Brier `0.2403 -> 0.1699`), **0.9054 AUROC** on mature unretracted disputed claims vs citation-matched landmarks (Cohort A, `N = 57`, `91.3%` breakthrough recall, `0.0%` breakthrough false direct-audit rate, independent of Semantic Scholar rate limits via OpenCitations Index v2 + Meta v1), and **0.8056 AUROC** on strictly preprint-masked Day-0 claims (Cohort D, `N = 80`, `+0.2673` lift, `p < 0.0001`), backed by **360 API-verified 5-layer discoveries** across all 8 disciplines.
+
+Three thin, zero-leak vertical proof dossiers (house-styled PDF + Markdown, `verify_zero_leak.py` PASS) are published in [`dossiers/`](./dossiers/):
+- **Biology, Pharma & Clinical R&D:** [Markdown](./dossiers/NewScience_NDI_v252_Biology_Pharma_RD_Dossier.md) | [PDF](./dossiers/NewScience_NDI_v252_Biology_Pharma_RD_Dossier.pdf)
+- **Materials, Chemistry & Energy R&D:** [Markdown](./dossiers/NewScience_NDI_v252_Materials_Chemistry_Energy_RD_Dossier.md) | [PDF](./dossiers/NewScience_NDI_v252_Materials_Chemistry_Energy_RD_Dossier.pdf)
+- **Frontier Deep-Tech VC & Grant Diligence:** [Markdown](./dossiers/NewScience_NDI_v252_Frontier_DeepTech_VC_Diligence_Dossier.md) | [PDF](./dossiers/NewScience_NDI_v252_Frontier_DeepTech_VC_Diligence_Dossier.pdf)
