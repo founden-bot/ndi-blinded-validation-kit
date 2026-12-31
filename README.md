@@ -70,3 +70,9 @@ Three thin, zero-leak vertical proof dossiers (house-styled PDF + Markdown, `ver
 Audit multi-paper bibliographies (DOIs, arXiv IDs, or BibTeX) against **65,887 Crossref Retraction Watch DOIs** (`doi:10.13003/c23rw1d9`) with NDI v2.5.3's Anti-Phantom Guard (`0/423` breakthrough false positives, `12/12` true retracted/EoC foundation catches):
 - **Reproducible Sample Pack & Commands:** [`portfolio-diligence/PORTFOLIO_DILIGENCE_SAMPLE_PACK.md`](./portfolio-diligence/PORTFOLIO_DILIGENCE_SAMPLE_PACK.md) | [`sample_portfolio.bib`](./portfolio-diligence/sample_portfolio.bib)
 - **Live Interfaces:** Web UI (`https://newscience.ac/discoveries` -> Portfolio audit tab), REST `POST https://newscience.ac/api/v1/evaluate-portfolio`, Python `pip install -U newscience` (`v0.3.0`, `newscience portfolio --bibtex sample_portfolio.bib`), Official MCP `ac.newscience/scientific-discovery-evaluator` (`evaluate_portfolio`).
+
+## Pre-JPM 2027 & NDI v2.5.4 Commercial Portfolio Due-Diligence Proof Pack (Dec 31, 2026)
+
+- **Zenodo Permanent DataCite DOI:** [`10.5281/zenodo.25819333`](https://doi.org/10.5281/zenodo.25819333) (CC BY 4.0, zero proprietary weights or sealed catches disclosed)
+- **Files in this repo:** [Proof Pack Markdown](./commercial-packs/NewScience_PreJPM_2027_NDI_v254_Portfolio_Diligence_Proof_Pack.md) | [2-Page House-Styled PDF](./commercial-packs/NewScience_PreJPM_2027_NDI_v254_Portfolio_Diligence_Proof_Pack.pdf)
+- **Headline Strictly Unseen Proof (NDI v2.5.4):** `0.8533` commercial portfolio T0 AUROC across `N = 30` real translational stacks (`107` papers, 5 disciplines, `p = 0.0043` vs prior portfolio mean `0.7778`, `p = 0.0203` vs Journal IF `0.6444`, `0.0%` breakthrough FP on homonym-safe Co-Author-Pair Retraction Watch History), `65,887` Crossref Retraction Watch DOIs live, `100% HTTP 200` across REST/MCP `v1.1.0`/PyPI `0.3.0`, and `5/5` live Stripe Checkout plans ahead of JPM Healthcare Conference 2027 (`Jan 11-14`).
