@@ -1,8 +1,8 @@
 # NewScience NDI v2.5.3 Portfolio Due-Diligence & Anti-Phantom Retraction Watch Sample Pack
 
 **Publisher:** NewScience (`https://newscience.ac`) | Operated by O-mega Enterprise, Inc. (United States)  
-**Engine Release:** NDI v2.5.3 (December 31, 2026) | **Open License:** CC BY 4.0 (zero private scoring weights disclosed)  
-**Primary Interfaces:** Web UI (`https://newscience.ac/discoveries` -> Portfolio audit tab) | REST (`POST https://newscience.ac/api/v1/evaluate-portfolio`) | Python (`pip install -U newscience`, `v0.3.0`) | Official MCP (`ac.newscience/scientific-discovery-evaluator`)
+**Engine Release:** NDI v2.5.3 (December 31, 2026) | **Corrected:** January 1, 2027 | **Open License:** CC BY 4.0 (zero private scoring weights disclosed)  
+**Primary Interfaces:** Web UI (`https://newscience.ac/discoveries` -> Portfolio audit tab) | REST (`POST https://newscience.ac/api/v1/evaluate-portfolio`) | Python (`pip install -U newscience`, `v0.3.1`) | Official MCP (`ac.newscience/scientific-discovery-evaluator`)
 
 ---
 
@@ -10,8 +10,10 @@
 
 R&D scouting teams, pharma BD groups, and deep-tech venture investment committees routinely audit a candidate startup's flagship papers. Two opposite failure modes silently break naive bibliography checks:
 
-1. **Silent Retracted / Expression-of-Concern (EoC) Foundation Contagion:** A newly posted paper or preclinical target study looks clean on the surface while directly relying on retracted or EoC-flagged Depth-1 foundation papers. Cross-checking outgoing Depth-1 reference edges against the **65,887 Crossref Retraction Watch DOIs** (`doi:10.13003/c23rw1d9`) catches silent foundation contagion (`12/12` true retracted/EoC foundation catches in our 578-paper, 23,074-edge cross-discipline audit).
-2. **Phantom Retraction False Positives from Crossref Fuzzy Reference Matching:** During our 23,074-edge audit, NewScience uncovered a systematic upstream data trap: Crossref's `doi-asserted-by:crossref` fuzzy reference matcher intermittently mis-links clean references in landmark papers to unrelated retracted DOIs (for example, fuzzy-linking clean references in DeepMind's FunSearch and Tokamak papers to retracted Hindawi `10.1155/2021/6593438`). NDI v2.5.3's **Anti-Phantom Guard** eliminates these upstream fuzzy mis-links, achieving **`0/423` (`0.00%`) breakthrough false positives** while keeping **`100%` (`12/12`)** true foundation contagion detection.
+1. **Silent Retracted / Expression-of-Concern (EoC) Foundation Contagion:** A newly posted paper or preclinical target study looks clean on the surface while directly relying on retracted or EoC-flagged Depth-1 foundation papers. Cross-checking outgoing Depth-1 reference edges against the **65,887 Crossref Retraction Watch DOIs** (`doi:10.13003/c23rw1d9`) shows which of them a paper cites.
+2. **Phantom Retraction False Positives from Crossref Fuzzy Reference Matching:** During our 23,074-edge audit, NewScience uncovered a systematic upstream data trap: Crossref's `doi-asserted-by:crossref` fuzzy reference matcher intermittently mis-links clean references in landmark papers to unrelated retracted DOIs (for example, fuzzy-linking clean references in DeepMind's FunSearch and Tokamak papers to retracted Hindawi `10.1155/2021/6593438`). Our filter leaves those wrong links out.
+
+> **Correction, 1 January 2027.** Until 1 January 2027 this page said the check raised no false alarms on 423 breakthrough papers (0 of 423) and caught 12 of 12 real cases. Please do not use those two figures: they were counted on the same papers the filter was built on. Ordinary papers do get flags. In our test of 1 January 2027, 24 of 1,000 random biomedical papers cited work that was already retracted or under an expression of concern, and none of those 1,000 papers had been retracted. A flag is a reason to look closer, never a finding that a paper is wrong. Current results: https://newscience.ac/validation
 
 ---
 
