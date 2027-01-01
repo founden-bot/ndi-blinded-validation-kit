@@ -1,7 +1,7 @@
 # Pre-Registered Protocol: Cross-Disciplinary Blinded Concordance Evaluation of AI-Accelerated Scientific Discovery Verification (`NDI-BC-2026-01`)
 
 - **Protocol ID:** `NDI-BC-2026-01`
-- **Version:** `1.0.0` (Pre-registered 2026-12-30 UTC)
+- **Version:** `1.1.0` (Amended 2027-01-01 UTC, before any rating was received; pre-registered as `1.0.0` on 2026-12-30 UTC, see Section 7)
 - **Sponsor / Research Platform:** NewScience (`https://newscience.ac`)
 - **Disciplines Covered (8):** Biology & Medicine, Materials & Chemistry, Computer Science & Systems, Earth & Climate, Physics & Fusion, Neuroscience, Astronomy & Astrophysics, Mathematics & Algorithms
 - **Sealed Answer Key SHA-256 Commitment:** `01db7af88fe455a8893b9eb2ad059dea9872e4c6004b9330d90dfef3d3dae997`
@@ -30,7 +30,7 @@ To enable rigorous independent scientific auditing while protecting commercial s
 1. **What IS Disclosed Openly (Thin Method-Level Credibility Proof):**
    - The pre-registered study design, endpoints, and statistical analysis plan in this document.
    - All 16 primary-API-verified papers (DOIs, venues, years, OpenAlex citation/reference counts) and every primary peer-reviewed audit or replication DOI (`Layer 1` to `Layer 3` provenance).
-   - Qualitative verification bands and AI-role attribution tiers grounded in Wang et al. (*Nature* 2023, `doi:10.1038/s41586-023-06221-2`).
+   - AI-role attribution tiers grounded in Wang et al. (*Nature* 2023, `doi:10.1038/s41586-023-06221-2`).
    - Cryptographic SHA-256 commitment to the sealed blinding key (`01db7af88fe455a8893b9eb2ad059dea9872e4c6004b9330d90dfef3d3dae997`) published prior to external reviewer data collection.
 2. **What Remains Strictly Private (Zero-Leak Boundary):**
    - Proprietary calibrated `NDI v2.0` / `v2.1` feature weights, regression coefficients, standardization constants, and internal server-only scoring formulas (`apps/app/src/lib/science/ndi-v2-engine.ts`, `import "server-only"`).
@@ -51,7 +51,7 @@ Cases are shuffled across `CASE-01` to `CASE-16` so reviewers cannot infer alter
 ### 3.2 Randomized Two-Arm Crossover Blinding
 For each case, reviewers inspect two unlabeled, brand-stripped briefings side by side (**Briefing Arm A** and **Briefing Arm B**):
 - **Control Arm (Standard Literature & Bibliometric Summary):** Paper title, DOI, publication year, venue, open-access status, OpenAlex citation count, reference count, and headline summary, representing standard search/bibliometric triage.
-- **Intervention Arm (Structured Multi-Layer Lineage & Audit Dossier):** The same bibliographic metadata augmented with Layer-1 live API verification, Layer-2 AI-role attribution, Layer-3 2-hop prior-work lineage footprint, Layer-3 independent citing-literature audit/replication DOIs, and a qualitative verification band (no numerical model weights or brand name).
+- **Intervention Arm (Structured Multi-Layer Lineage & Audit Dossier):** The same bibliographic metadata augmented with Layer-1 live API verification, Layer-2 AI-role attribution, Layer-3 2-hop prior-work lineage footprint, and Layer-3 independent citing-literature audit/replication references (no verdict of the platform's own, no numerical model weights and no brand name).
 
 Assignment to Arm A vs Arm B is pairwise balanced within each discipline (8 cases place the structured dossier in Arm A; 8 cases place it in Arm B) via a deterministic seed stored exclusively in the sealed answer key.
 
@@ -99,3 +99,15 @@ Upon reaching `>= 3` completed independent audits, NewScience will publish an un
 7. Haibe-Kains, B. et al. (2020). Transparency and reproducibility in artificial intelligence. *Nature*, 586, E14-E16. `doi:10.1038/s41586-020-2766-y`
 8. Mignan, A., & Broccardo, M. (2019). One neuron versus deep learning in aftershock prediction. *Nature*, 574, E1-E3. `doi:10.1038/s41586-019-1582-8`
 9. Snellen, I. A. G. et al. (2020). Re-analysis of the 267 GHz ALMA observations of Venus: No statistically significant detection of phosphine. *Astronomy & Astrophysics*, 644, L2. `doi:10.1051/0004-6361/202039559`
+
+---
+
+## 7. Amendment 1 (version 1.1.0, 1 January 2027)
+
+Made on 1 January 2027 UTC, when 0 reviewers had rated a case. Arm assignments, cases, endpoints, success gate, kill criterion and the sealed answer key are unchanged.
+
+1. **The briefings no longer state the platform's own verdict.** In version 1.0.0 the structured dossier ended with a line such as "Independently Replicated Breakthrough (L5)" or "Formally Retracted / Refuted". Reviewers are asked to classify the same paper, so that line gave them the answer and would have raised endpoint E1 without any reading. It is removed from all 16 cases.
+2. **Eight dossiers now cite outside sources instead of the paper itself.** In version 1.0.0 the audit and replication reference of CASE-01, 03, 07, 08, 09, 10, 12 and 15 was the paper's own DOI (for CASE-08, the retracted article instead of its retraction notice). Their text is rewritten from sources by other groups, including what those sources found wanting. Where no outside replication was found, the dossier says so.
+3. **Two statements in version 1.0.0 were wrong and are corrected.** CASE-07 said both planets passed independent validation; the statistical validation was in the paper itself. CASE-08 gave methodological and data integrity failures as the reason for the retraction; the notice names compromised editorial handling and peer review among the concerns in a guest-edited issue.
+
+The OSF registration and the first Zenodo deposit (doi:10.5281/zenodo.25804151) hold version 1.0.0; this version is doi:10.5281/zenodo.25855026. Ratings made on version 1.0.0, if any arrive, will be reported separately.
