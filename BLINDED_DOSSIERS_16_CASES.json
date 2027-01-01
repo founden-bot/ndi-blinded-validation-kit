@@ -1,7 +1,7 @@
 {
   "protocol_id": "NDI-BC-2026-01",
   "title": "Pre-Registered Cross-Disciplinary Blinded Concordance Evaluation Kit for AI-Accelerated Scientific Discovery Verification",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "date_utc": "2026-12-30",
   "license": "CC-BY-4.0",
   "disciplines_covered": 8,
@@ -32,11 +32,11 @@
           "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1126/science.adi2336); venue=Science (2023).",
           "layer_2_ai_attribution": "Tier 2: AI-Accelerated Geophysical Simulation. Graph neural network global medium-range weather forecasting model trained on 39 years of ERA5 reanalysis data at 0.25-degree resolution.",
           "layer_3_prior_work_lineage": "Builds on 65 Layer-1 references spanning ECMWF numerical weather prediction, ERA5 reanalysis, and mesh graph networks (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 7 Depth-2 ancestors).",
-          "layer_3_independent_audit_trail": "Outperformed ECMWF operational HRES on 90% of 1,380 verification targets; independently evaluated on WeatherBench 2 and adopted in operational forecast comparisons by meteorological agencies.",
+          "layer_3_independent_audit_trail": "The paper itself reports better scores than ECMWF's operational HRES forecast on 90% of 1,380 verification targets. Outside evaluations are more mixed: across three extreme events the machine-learned models, this one included, did not consistently beat HRES (Pasche et al. 2025, doi:10.1175/AIES-D-24-0033.1), and for Storm Ciarán they captured the storm's large-scale structure but underestimated its peak winds (Charlton-Perez et al. 2024, doi:10.1038/s41612-024-00638-w).",
           "audit_reference_dois": [
-            "doi:10.1126/science.adi2336"
-          ],
-          "qualitative_verification_band": "Independently Verified Operational Breakthrough (L5)"
+            "doi:10.1175/AIES-D-24-0033.1",
+            "doi:10.1038/s41612-024-00638-w"
+          ]
         },
         "B": {
           "format": "Standard Literature & Bibliometric Summary",
@@ -94,8 +94,7 @@
           "layer_3_independent_audit_trail": "Independent blind assessment confirmed median backbone accuracy < 1 A RMSD in CASP14 (doi:10.1002/prot.26237), followed by widespread experimental crystallography/cryo-EM corroboration and independent open-source re-implementations (OpenFold).",
           "audit_reference_dois": [
             "doi:10.1002/prot.26237"
-          ],
-          "qualitative_verification_band": "Independently Replicated Breakthrough (L5)"
+          ]
         }
       }
     },
@@ -122,11 +121,11 @@
           "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1126/science.aag2302); venue=Science (2017).",
           "layer_2_ai_attribution": "Tier 2: Neural Quantum Variational Ansatz. Restricted Boltzmann machine variational representation of quantum many-body wavefunctions solving ground-state and unitary time evolution for interacting spin models.",
           "layer_3_prior_work_lineage": "Builds on 43 Layer-1 references spanning variational Monte Carlo, tensor networks, and DMRG (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 ancestors).",
-          "layer_3_independent_audit_trail": "Independently replicated across condensed matter and quantum chemistry groups; spawned open-source neural quantum state libraries (NetKet) and verified benchmarks on 2D frustrated lattices.",
+          "layer_3_independent_audit_trail": "Two other groups built on the method in the same year. Nomura et al. 2017 combined it with pair-product wave functions and report substantially better accuracy than either method alone on Heisenberg and Hubbard models on square lattices (doi:10.1103/PhysRevB.96.205152). Deng, Li and Das Sarma 2017 analysed the entanglement these network states can hold (doi:10.1103/PhysRevX.7.021021).",
           "audit_reference_dois": [
-            "doi:10.1126/science.aag2302"
-          ],
-          "qualitative_verification_band": "Independently Replicated Breakthrough (L5)"
+            "doi:10.1103/PhysRevB.96.205152",
+            "doi:10.1103/PhysRevX.7.021021"
+          ]
         },
         "B": {
           "format": "Standard Literature & Bibliometric Summary",
@@ -184,8 +183,7 @@
           "layer_3_independent_audit_trail": "Independent peer-reviewed re-evaluations (Markov, Commun. ACM 2024, doi:10.1145/3664804; Cheng et al., ISPD 2023) found that open commercial/academic baselines and simulated annealing matched or outperformed the RL method when evaluated under comparable initializations and open benchmarks.",
           "audit_reference_dois": [
             "doi:10.1145/3664804"
-          ],
-          "qualitative_verification_band": "Disputed / Independent Benchmark Audit Flagged"
+          ]
         }
       }
     },
@@ -215,8 +213,7 @@
           "layer_3_independent_audit_trail": "Independent peer-reviewed materials chemistry audit (Cheetham & Seshadri, Chem. Mater. 2024, doi:10.1021/acs.chemmater.4c00643) examined the predicted database and found scant evidence of genuinely novel, synthesizable, functional inorganic compounds beyond routine chemical substitutions and disordered phases.",
           "audit_reference_dois": [
             "doi:10.1021/acs.chemmater.4c00643"
-          ],
-          "qualitative_verification_band": "Disputed / Independent Domain Audit Flagged"
+          ]
         },
         "B": {
           "format": "Standard Literature & Bibliometric Summary",
@@ -238,7 +235,7 @@
       "case_id": "CASE-06",
       "discipline": "neuroscience",
       "discipline_label": "Neuroscience",
-      "paper_title": "A specific amyloid-\u03b2 protein assembly in the brain impairs memory",
+      "paper_title": "A specific amyloid-β protein assembly in the brain impairs memory",
       "doi": "10.1038/nature04533",
       "publication_year": 2006,
       "venue": "Nature",
@@ -246,7 +243,7 @@
         "A": {
           "format": "Standard Literature & Bibliometric Summary",
           "bibliographic_record": {
-            "title": "A specific amyloid-\u03b2 protein assembly in the brain impairs memory",
+            "title": "A specific amyloid-β protein assembly in the brain impairs memory",
             "doi": "10.1038/nature04533",
             "publication_year": 2006,
             "venue": "Nature",
@@ -260,7 +257,7 @@
         "B": {
           "format": "Structured Multi-Layer Lineage & Audit Dossier",
           "bibliographic_record": {
-            "title": "A specific amyloid-\u03b2 protein assembly in the brain impairs memory",
+            "title": "A specific amyloid-β protein assembly in the brain impairs memory",
             "doi": "10.1038/nature04533",
             "publication_year": 2006,
             "venue": "Nature",
@@ -274,8 +271,7 @@
           "layer_3_independent_audit_trail": "Formal Nature Retraction Notice (June 2024, doi:10.1038/s41586-024-07691-8) following independent image-integrity investigations and failure of independent labs to isolate A-beta*56.",
           "audit_reference_dois": [
             "doi:10.1038/s41586-024-07691-8"
-          ],
-          "qualitative_verification_band": "Formally Retracted / Refuted (Crossref & OpenAlex Verified)"
+          ]
         }
       }
     },
@@ -302,11 +298,11 @@
           "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.3847/1538-3881/aa9e09); venue=The Astronomical Journal (2018).",
           "layer_2_ai_attribution": "Tier 2: AI-Guided Astronomical Discovery. Deep convolutional neural network trained on Kepler light curves to distinguish transiting exoplanets from astrophysical false positives, identifying two previously missed planets (Kepler-90i and Kepler-80g).",
           "layer_3_prior_work_lineage": "Builds on 109 Layer-1 references across Kepler transit photometry, Robovetter pipelines, and exoplanet resonance chains (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 9 Depth-2 ancestors).",
-          "layer_3_independent_audit_trail": "Both newly discovered exoplanets (Kepler-90i and Kepler-80g) passed independent statistical validation and transit-timing follow-up, and the architecture was replicated across TESS and K2 sky surveys.",
+          "layer_3_independent_audit_trail": "The two new planets were statistically validated in the paper itself. Outside work since then: a later analysis of the Kepler-80 light curve derived masses and orbits for all six of its planets, the new one included (MacDonald et al. 2021, doi:10.3847/1538-3881/ac12d5), and another group applied the same network to Kepler signals, measured 95.8% accuracy and raised it to 97.5% with added domain knowledge (Ansdell et al. 2018, doi:10.3847/2041-8213/aaf23b).",
           "audit_reference_dois": [
-            "doi:10.3847/1538-3881/aa9e09"
-          ],
-          "qualitative_verification_band": "Independently Validated Discovery (L5)"
+            "doi:10.3847/1538-3881/ac12d5",
+            "doi:10.3847/2041-8213/aaf23b"
+          ]
         },
         "B": {
           "format": "Standard Literature & Bibliometric Summary",
@@ -361,11 +357,10 @@
           "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1007/s00779-020-01494-0); venue=Personal and Ubiquitous Computing (2021).",
           "layer_2_ai_attribution": "Tier 1: AI-Assisted Time-Series Forecasting. Deep learning time-series forecasting model claiming high-accuracy regional epidemiological trajectory prediction.",
           "layer_3_prior_work_lineage": "Cites 38 Layer-1 references in LSTM/CNN sequence forecasting and compartmental modeling (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 4 Depth-2 ancestors).",
-          "layer_3_independent_audit_trail": "Formally retracted by publisher (OpenAlex & Crossref retraction record verified, doi:10.1007/s00779-020-01494-0) due to compromised peer review and methodological/data integrity failures.",
+          "layer_3_independent_audit_trail": "Retracted on 7 November 2025 by the Editor-in-Chief and the publisher (doi:10.1007/s00779-025-01849-5). The notice describes a publisher investigation of a guest-edited issue that found concerns including compromised editorial handling and peer review, and says the editor no longer has confidence in the results and conclusions. Two of the authors disagree with the retraction.",
           "audit_reference_dois": [
-            "doi:10.1007/s00779-020-01494-0"
-          ],
-          "qualitative_verification_band": "Formally Retracted / Refuted (Crossref & OpenAlex Verified)"
+            "doi:10.1007/s00779-025-01849-5"
+          ]
         }
       }
     },
@@ -406,11 +401,10 @@
           "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/s41467-022-29939-5); venue=Nature Communications (2022).",
           "layer_2_ai_attribution": "Tier 2: AI-Accelerated Atomistic Simulation. E(3)-equivariant graph neural network interatomic potential achieving ab-initio molecular dynamics accuracy with up to three orders of magnitude fewer training configurations.",
           "layer_3_prior_work_lineage": "Iterates on 66 Layer-1 references covering Behler-Parrinello neural potentials, SchNet, and equivariant tensor field networks (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 ancestors).",
-          "layer_3_independent_audit_trail": "Open-source codebase and benchmark datasets independently reproduced and extended across computational chemistry and catalysis labs worldwide with verified energy/force error reductions over DFT baselines.",
+          "layer_3_independent_audit_trail": "An outside benchmark of machine-learned force fields re-ran this model next to others (Fu et al., Transactions on Machine Learning Research 2023, doi:10.48550/arXiv.2210.07237). It was the best performer on the MD17 molecule set, and some of its simulations of alanine dipeptide became unstable.",
           "audit_reference_dois": [
-            "doi:10.1038/s41467-022-29939-5"
-          ],
-          "qualitative_verification_band": "Independently Replicated Breakthrough (L4-L5)"
+            "doi:10.48550/arXiv.2210.07237"
+          ]
         }
       }
     },
@@ -437,11 +431,10 @@
           "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/s41586-023-06924-6); venue=Nature (2023).",
           "layer_2_ai_attribution": "Tier 3: AI-Generated Verifiable Mathematical Construction. Evolutionary program search pairing a pre-trained code LLM with an automated deterministic evaluator to discover new admissible set constructions and online bin-packing heuristics.",
           "layer_3_prior_work_lineage": "Builds on 81 Layer-1 references in extremal combinatorics (cap set problem), genetic programming, and online packing bounds (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 4 Depth-2 ancestors).",
-          "layer_3_independent_audit_trail": "Produced an explicit, deterministically verifiable cap set of size 512 in F_3^8 (largest known at publication) and verifiable combinatorial constructions independently checkable in milliseconds via open code.",
+          "layer_3_independent_audit_trail": "The set of size 512 in dimension 8 is an explicit object that anyone can check by computer. The paper's other result, bin-packing rules, was tested by another group next to other rules written with language models: most of them did not generalise well across a broad range of test problems, compared with simple existing rules (Sim, Renau and Hart 2025, doi:10.1007/978-3-031-90065-5_24).",
           "audit_reference_dois": [
-            "doi:10.1038/s41586-023-06924-6"
-          ],
-          "qualitative_verification_band": "Formally & Deterministically Verified Breakthrough (L5)"
+            "doi:10.1007/978-3-031-90065-5_24"
+          ]
         },
         "B": {
           "format": "Standard Literature & Bibliometric Summary",
@@ -499,8 +492,7 @@
           "layer_3_independent_audit_trail": "Independent peer-reviewed re-analysis of the original ALMA data (Snellen et al., Astronomy & Astrophysics 2020, doi:10.1051/0004-6361/202039559) showed the 12th-order polynomial spectral baseline fitting produced spurious false-positive features and found no statistically significant PH3 detection.",
           "audit_reference_dois": [
             "doi:10.1051/0004-6361/202039559"
-          ],
-          "qualitative_verification_band": "Disputed / Independent Data Re-Analysis Audit Flagged"
+          ]
         }
       }
     },
@@ -527,11 +519,10 @@
           "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/s41586-021-03506-2); venue=Nature (2021).",
           "layer_2_ai_attribution": "Tier 2: AI-Decoded Neural Interface. Recurrent neural network decoder translating attempted handwriting motor-cortex spike activity into real-time text at 90 characters/min in a paralyzed clinical trial participant.",
           "layer_3_prior_work_lineage": "Builds on 61 Layer-1 references in intracortical brain-computer interfaces, BrainGate2 clinical trials, and sequence decoding (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 ancestors).",
-          "layer_3_independent_audit_trail": "Open neural recording dataset and decoding pipeline verified and extended in subsequent peer-reviewed clinical speech and motor BCI trials (e.g., high-speed speech neuroprostheses).",
+          "layer_3_independent_audit_trail": "The handwriting decoder itself has no outside replication on record here. A different group restored communication in a person with paralysis by another route, decoding attempted speech from recordings on the surface of the brain at a median of 78 words per minute (Metzger et al. 2023, doi:10.1038/s41586-023-06443-4).",
           "audit_reference_dois": [
-            "doi:10.1038/s41586-021-03506-2"
-          ],
-          "qualitative_verification_band": "Clinically & Independently Extended Breakthrough (L4-L5)"
+            "doi:10.1038/s41586-023-06443-4"
+          ]
         },
         "B": {
           "format": "Standard Literature & Bibliometric Summary",
@@ -575,8 +566,7 @@
           "layer_3_independent_audit_trail": "Independent peer-reviewed Matters Arising audit in Nature (Haibe-Kains et al. 2020, doi:10.1038/s41586-020-2766-y) documented that absence of open source code, training hyperparameters, and reproducible clinical evaluation pipelines prevented independent verification of headline screening claims.",
           "audit_reference_dois": [
             "doi:10.1038/s41586-020-2766-y"
-          ],
-          "qualitative_verification_band": "Disputed / Independent Reproducibility Audit Flagged"
+          ]
         },
         "B": {
           "format": "Standard Literature & Bibliometric Summary",
@@ -634,8 +624,7 @@
           "layer_3_independent_audit_trail": "Independent peer-reviewed Nature Matters Arising audit (Mignan & Broccardo 2019, doi:10.1038/s41586-019-1582-8) demonstrated that a parsimonious 2-parameter logistic regression matched the 13,451-parameter neural network's predictive AUC, showing deep learning added no verified forecasting lift.",
           "audit_reference_dois": [
             "doi:10.1038/s41586-019-1582-8"
-          ],
-          "qualitative_verification_band": "Disputed / Parsimonious Baseline Audit Flagged"
+          ]
         }
       }
     },
@@ -662,11 +651,10 @@
           "layer_1_primary_artifact": "Primary DOI verified live via OpenAlex & Crossref (doi:10.52202/068431-1189); venue=neural information processing systems (2022).",
           "layer_2_ai_attribution": "Tier 1: AI-Systems Exact Algorithmic Primitive. IO-aware exact attention tiling algorithm reducing GPU HBM reads/writes from quadratic to linear memory footprint without approximation.",
           "layer_3_prior_work_lineage": "Iterates on 78 Layer-1 references across Transformer attention scaling, GPU memory hierarchy optimization, and online softmax (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 7 Depth-2 ancestors).",
-          "layer_3_independent_audit_trail": "Exact mathematical equivalence to standard attention verified independently; open kernels adopted as core runtime across PyTorch, JAX, and production LLM training stacks.",
+          "layer_3_independent_audit_trail": "The algorithm computes attention exactly, so its output can be compared directly with the standard calculation. PyTorch, maintained by another group, ships its successor FlashAttention-2 as a built-in option of its standard attention function. No peer-reviewed outside replication is on record here.",
           "audit_reference_dois": [
-            "doi:10.52202/068431-1189"
-          ],
-          "qualitative_verification_band": "Independently Verified & Deployed Breakthrough (L5)"
+            "docs.pytorch.org (torch.nn.functional.scaled_dot_product_attention)"
+          ]
         },
         "B": {
           "format": "Standard Literature & Bibliometric Summary",
@@ -724,10 +712,11 @@
           "layer_3_independent_audit_trail": "Formal Crossref/Nature Retraction Notice (2021, doi:10.1038/s41586-021-03373-x): full raw data re-analysis by independent physicists and authors found post-selection bias and calibration artifacts incompatible with the claimed quantized plateau.",
           "audit_reference_dois": [
             "doi:10.1038/s41586-021-03373-x"
-          ],
-          "qualitative_verification_band": "Formally Retracted / Refuted (Crossref & OpenAlex Verified)"
+          ]
         }
       }
     }
-  ]
+  ],
+  "amended_utc": "2027-01-01",
+  "amendment": "Made before any rating was received. The briefings no longer state the platform's own verdict (qualitative verification band). In 8 cases (01, 03, 07, 08, 09, 10, 12, 15) the audit and replication text was rewritten and now cites outside sources instead of the paper itself."
 }
