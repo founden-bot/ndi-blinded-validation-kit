@@ -1,6 +1,8 @@
 # NewScience Pre-Registered Blinded Concordance Evaluation Kit (`NDI-BC-2026-01`)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25804151.svg)](https://doi.org/10.5281/zenodo.25804151)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25855026.svg)](https://doi.org/10.5281/zenodo.25855026)
+
+**Version 1.1.0 (1 January 2027).** Amended before any rating was received: the briefings no longer state our own verdict, and eight dossiers cite outside sources instead of the paper itself. Section 7 of the protocol lists every change.
 
 This repository contains the public, zero-leak evaluation materials for **Protocol NDI-BC-2026-01**: an independent blinded concordance study testing whether structured multi-layer prior-work lineage and citing-literature audit dossiers improve scientific diligence over standard bibliographic search across 8 AI-accelerated scientific disciplines.
 
@@ -34,7 +36,7 @@ The sealed blinding key and ground-truth stratum labels are held privately prior
 
 ## Permanent Archive & Participation
 
-- **Permanent Zenodo DOI:** https://doi.org/10.5281/zenodo.25804151 (submitted to Zenodo Metascience, Research Integrity Resources, Science Governance & Scientometrics, and Scientometrics communities)
+- **Permanent Zenodo DOI:** https://doi.org/10.5281/zenodo.25855026 (version 1.1.0); https://doi.org/10.5281/zenodo.25804151 (version 1.0.0, submitted to Zenodo Metascience, Research Integrity Resources, Science Governance & Scientometrics, and Scientometrics communities)
 - **OSF Public Open-Ended Pre-Registration DOI:** https://doi.org/10.17605/OSF.IO/9ER4V (https://osf.io/9er4v/)
 - **MetaArXiv Preprint (submitted 2026-12-30, pending pre-moderation):** https://osf.io/preprints/metaarxiv/akrx3_v1
 - **Universal Live Citing-Literature Audit (`https://newscience.ac/discoveries`):** `0.8926` unseen AUROC across 250M+ DOIs and arXiv IDs (zero LLM memorization leakage).
