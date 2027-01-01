@@ -6,13 +6,13 @@ authors:
   - name: "NewScience Research (O-mega Enterprise, Inc.)"
     website: "https://newscience.ac"
     email: "hello@newscience.ac"
-version: "1.1.0"
+version: "1.1.1"
 date-released: "2027-01-01"
 license: "CC-BY-4.0"
-doi: "10.5281/zenodo.25855026"
+doi: "10.5281/zenodo.25866561"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25855026"
+    value: "10.5281/zenodo.25866561"
     description: "Zenodo public archive (5 zero-leak protocol files)"
   - type: doi
     value: "10.17605/OSF.IO/9ER4V"

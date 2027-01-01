@@ -1,7 +1,7 @@
 # Pre-Registered Protocol: Cross-Disciplinary Blinded Concordance Evaluation of AI-Accelerated Scientific Discovery Verification (`NDI-BC-2026-01`)
 
 - **Protocol ID:** `NDI-BC-2026-01`
-- **Version:** `1.1.0` (Amended 2027-01-01 UTC, before any rating was received; pre-registered as `1.0.0` on 2026-12-30 UTC, see Section 7)
+- **Version:** `1.1.1` (Amended 2027-01-01 UTC, before any rating was received; pre-registered as `1.0.0` on 2026-12-30 UTC, see Sections 7 and 8)
 - **Sponsor / Research Platform:** NewScience (`https://newscience.ac`)
 - **Disciplines Covered (8):** Biology & Medicine, Materials & Chemistry, Computer Science & Systems, Earth & Climate, Physics & Fusion, Neuroscience, Astronomy & Astrophysics, Mathematics & Algorithms
 - **Sealed Answer Key SHA-256 Commitment:** `01db7af88fe455a8893b9eb2ad059dea9872e4c6004b9330d90dfef3d3dae997`
@@ -13,11 +13,11 @@
 
 Evaluating whether an AI-accelerated scientific claim represents an independently verifiable breakthrough or an overstated, irreproducible, or refuted result is an acute bottleneck for domain scientists, metascience researchers, research funders, and R&D diligence teams. Citation counts and journal prestige fail sharply when high-profile publications in *Nature* or *Science* are later audited, disputed, or retracted (for example, Cheetham & Seshadri, *Chem. Mater.* 2024, `doi:10.1021/acs.chemmater.4c00643`; Leeman et al., *Chem* 2024, `doi:10.1016/j.chempr.2024.02.011`; Markov, *Commun. ACM* 2024, `doi:10.1145/3664804`; Haibe-Kains et al., *Nature* 2020, `doi:10.1038/s41586-020-2766-y`).
 
-Prior internal empirical calibration of the NewScience Discovery Index (`NDI v2.0` / `v2.1`) on a primary-API-verified cohort of `N = 219` papers across 8 scientific disciplines (102 independently verified breakthroughs vs 117 disputed, retracted, or unverified controls assembled via OpenAlex, Crossref, Semantic Scholar, Europe PMC, and OpenCitations COCI v2) established:
+The platform's own scores have been tested by computer, and the results below were corrected on 1 January 2027:
 
-- **Leave-One-Discipline-Out (8-Discipline LODO) AUROC:** `0.9582` (`NDI v2.0` calibrated full; `0.9716` under `NDI v2.1` citing-literature stance audit retrieval).
-- **1:1 Citation-Matched Stress Test (45 matched pairs, `N = 90`, median ~792 vs ~747 citations):** `0.9289` AUROC (`NDI v2.0`) vs `0.5136` raw citations, `0.6267` citation velocity, `0.6914` journal prestige, and `0.7388` naive single-pass LLM baseline (all paired bootstrap comparisons `p < 0.0001`).
-- **Temporal Out-of-Time Split (trained <=2022, tested >=2023, `N_test = 78`):** `0.9688` AUROC (`NDI v2.0`, Brier `0.0448`).
+- **On papers the score was not calibrated on:** AUROC `0.86` on `N = 261` papers, well-known breakthroughs next to disputed or retracted papers. None of them was among the `219` papers used for calibration. The score reads what other scientists have since published about a claim.
+- **It does not predict.** On `420` biomedical papers retracted in November and December 2026, next to `420` random papers and scored only on what was public on 31 October 2026, it reached `0.54`. Publication counts reached `0.64` and one plain question to an AI model about the abstract reached `0.80`.
+- **Withdrawn figures.** Versions `1.0.0` and `1.1.0` of this protocol gave `0.9582`, `0.9716`, `0.9289` and `0.9688` in this section and compared them with citation counts, journal prestige and a single AI question. They were measured within the `219` calibration papers, so they were too high, and the comparisons do not hold for new papers.
 
 Computational benchmarks alone cannot verify real-world scientific utility. This protocol pre-registers an **external, blinded concordance evaluation** with independent domain scientists, metascience/scientometrics researchers, and commercial R&D scouts to test whether NewScience's structured multi-layer lineage and audit dossiers genuinely outperform standard bibliographic search in human diligence decisions.
 
@@ -111,3 +111,7 @@ Made on 1 January 2027 UTC, when 0 reviewers had rated a case. Arm assignments, 
 3. **Two statements in version 1.0.0 were wrong and are corrected.** CASE-07 said both planets passed independent validation; the statistical validation was in the paper itself. CASE-08 gave methodological and data integrity failures as the reason for the retraction; the notice names compromised editorial handling and peer review among the concerns in a guest-edited issue.
 
 The OSF registration and the first Zenodo deposit (doi:10.5281/zenodo.25804151) hold version 1.0.0; this version is doi:10.5281/zenodo.25855026. Ratings made on version 1.0.0, if any arrive, will be reported separately.
+
+## 8. Amendment 2 (version 1.1.1, 1 January 2027)
+
+Made on 1 January 2027 UTC, when 0 reviewers had rated a case. Only the background in Section 1 changed. Its figures for the platform's own scores were too high and are replaced. Cases, briefings, arm assignments, endpoints, success gate, kill criterion and the sealed answer key are unchanged from version 1.1.0.

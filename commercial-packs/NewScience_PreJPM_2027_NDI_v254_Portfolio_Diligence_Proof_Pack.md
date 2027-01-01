@@ -1,41 +1,57 @@
-# NewScience Pre-JPM 2027 & Multi-Discipline Portfolio Due-Diligence Proof Pack (NDI v2.5.4)
+# Withdrawn on 1 January 2027
 
-**Publisher:** NewScience (`https://newscience.ac`) | Operated by O-mega Enterprise, Inc. (Delaware C-corp, United States) | Contact: `hello@newscience.ac`  
-**Audience:** Biotech institutional investors, pharma BD & R&D scouting teams preparing for J.P. Morgan Healthcare Conference 2027 (Jan 11-14), and deep-tech venture & grant diligence desks across 8 scientific disciplines  
-**Release Date:** December 31, 2026 | **Open Proof Identifiers:** Zenodo Kit `doi:10.5281/zenodo.25804151` | Portfolio Cookbook `doi:10.5281/zenodo.25818126` | OSF Pre-Registration `doi:10.17605/OSF.IO/9ER4V`
+This file held the NewScience portfolio proof pack of 31 December 2026 (version 2.5.4). Several of its figures did not hold up when we tested our scores again on 1 January 2027, so it is withdrawn. Please do not use or quote them. The corrected results below replace it.
 
----
+This sheet replaces the figures in every NewScience proof pack and dossier dated December 2026.
 
-## 1. Two Immediate Diligence Problems Solved Before JPM 2027 (Jan 11-14)
+On 1 January 2027 we tested our own scores again, on outcomes that came after the cut-off date, next to simple publication counts and one plain question to an AI model. Several figures we had published or sent in December 2026 did not hold up. This sheet replaces them. If you have one of our December proof packs, dossiers, articles or letters, please use the figures here.
 
-1. **Pre-JPM Biotech Catalyst & Institutional Positioning Blind Spots:** Ahead of J.P. Morgan Healthcare Conference 2027, institutional desks and pharma BD teams need primary-source verification across confirmed conference talks, pending FDA PDUFA target dates, Phase 2/3 readout timing, cash runway, and specialist healthcare fund positioning without paying $25,000+ legacy terminal seats. NewScience links **144 confirmed JPM 2027 presentations**, **34 catalyst-heavy presenters**, **117 pending FDA PDUFA dates**, **297 expected 2027 clinical readouts**, **655 US-listed biotechs (4,602 dated events, 633 priced stock moves)**, and **82 specialist biotech hedge fund 13F portfolios (3,645 holdings)** in one source-linked registry.
-2. **Translational Portfolio Literature Risk (Biotech, Materials, Energy, Physics, Neuroscience & AI-Science):** Multi-paper startup and R&D decks routinely hide two silent failure modes missed by citation counts and journal impact factors: (a) **Depth-1 retracted or Expression-of-Concern (EoC) foundation papers** underlying key claims, and (b) **recurring co-author-pair retraction history** across prior publications outside the submitted bibliography. Meanwhile, naive LLM diligence tools suffer **99.3% memorization leakage** (recognizing 136 of 137 de-identified famous papers from pretraining memory).
+AUROC is how often a score ranks a true case above a false one. 1.00 is perfect and 0.50 is a coin toss.
 
----
+## Will a drug trial lead to FDA approval?
 
-## 2. Verified NDI v2.5.4 Empirical Proof (Thin Method-Level Summary, Zero Private Weights)
+**Now:** AUROC 0.69 for Phase 3 and 0.66 for Phase 2
 
-| Evaluation Suite | Strictly Unseen Scope | Verified Result | Key Decision Lift |
-|---|---|---|---|
-| **Commercial Multi-Paper Portfolio Backtest (NDI v2.5.4, SHA-256 Sealed T0)** | `N = 30` real translational stacks (`107` papers across 5 disciplines: biotech, materials-chemistry, energy-physics, neuroscience-medai, ai-science; `0/107` training overlap) | **0.8533 AUROC** (`Brier 0.1672`) | **+0.0756** lift vs prior production portfolio mean (`0.7778`, `95% CI [+0.0134, +0.1722]`, **`p = 0.0043`**); **+0.2088** vs Journal 2yr IF (`0.6444`, **`p = 0.0203`**); **+0.0568** vs matched T0 citation velocity (`0.7956`); **0.0%** (`0/15`) breakthrough FP on homonym-safe Co-Author-Pair Retraction Watch History |
-| **Single-Paper 8-Discipline Unseen OOS Benchmark (NDI v2.5.2+)** | `N = 261` strictly unseen papers across 8 disciplines (`0` training overlap) | **0.8599 AUROC** (`Brier 0.1699`) | **+0.0765** lift (`p < 0.0001`); Cohort A mature unretracted disputed vs landmarks **0.9054 AUROC** (`91.3%` breakthrough recall, `0.0%` breakthrough false direct-audit rate); Cohort D strictly preprint-masked Day-0 **0.8056 AUROC** (`p < 0.0001`) |
-| **Live Anti-Phantom Depth-1 Retraction Watch Audit** | `578` multi-discipline papers (`23,074` Depth-1 edges) audited live against **65,887 Crossref Retraction Watch DOIs** (`doi:10.13003/c23rw1d9`) | **0.00% FP (`0/423`)** | Eliminates Crossref fuzzy-matcher phantom mis-links while keeping **100% (`12/12`)** true retracted/EoC foundation contagion catches live in production Postgres |
-| **Live Production Reliability Audit (Dec 31, 2026)** | REST `/api/v1/evaluate-portfolio`, Streamable HTTP MCP `v1.1.0`, PyPI `newscience==0.3.0`, Stripe Checkout | **100% HTTP 200** | `5/5` live Stripe Checkout plans verified; `360` API-verified 5-layer discoveries (`2,819` primary sources, `2,063` quote-locked claims, `2,963` Depth 1-3 lineage edges) |
+**Replaces:** 0.7836 for Phase 3 and 0.7155 for Phase 2. Also 0.7728, 0.7672 and 0.7637 for other cuts of the same test, and a 15.8x gap in approvals between the top and bottom groups (2.2% to 35.0%, or 3.3% to 40.4% outside Asia).
 
----
+The earlier test counted some older drugs as new and missed some approvals. The corrected test covers 847 new drugs in Phase 3 and 1,498 in Phase 2, in trials that started from 2016 to 2023, with approvals to the end of 2026. Outside Asia, the FDA approved 47% of the Phase 3 drugs the score ranked highest and 13% of those it ranked lowest. Two free facts, how many trials the sponsor ran before and whether there was an earlier Phase 2, do about as well (0.67). On 308 drugs that started Phase 3 from 2024 to mid 2025 the score read 0.51, with 14 approved so far.
 
-## 3. Ready-to-Use Commercial Offers & Self-Serve Verification (Live Today)
+## Does one paper's claim hold up?
 
-| Offer / Interface | Price & Access | Immediate Value for Buyers & Evaluators |
-|---|---|---|
-| **JPM 2027 Team Briefing Book** | **$149 once** (whole team, PDF + Excel updated daily through Jan 14) | 144 confirmed JPM 2027 talks cross-indexed with 34 catalyst-heavy presenters, FDA PDUFA dates, cash runway, and 82 specialist 13F biotech funds. Free Vertex sample PDF & Excel at `https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=commercial_pack&utm_medium=pdf&utm_campaign=prejpm_2027_ndi_v254` |
-| **Researcher Pro** | **21-day free trial**, then **$49/mo** | Up to 25 papers per portfolio due-diligence batch (DOI/arXiv/BibTeX), IC-ready Markdown/CSV/JSON exports, full 3,645-row 13F holdings & 4,602-event biotech exports. `https://newscience.ac/pricing?utm_source=commercial_pack&utm_medium=pdf&utm_campaign=prejpm_2027_ndi_v254` |
-| **Institutional (Up to 10 Seats + Model Rights)** | **$299/mo** or **$2,990/yr** (Stripe card/invoice or **AWS Marketplace**) | Full API, MCP, and internal modeling license across 8 scientific disciplines and biotech catalysts. AWS Marketplace: `https://aws.amazon.com/marketplace/pp/prodview-rtsgilmsydihm` |
-| **Zero-Auth Live Testing (Web, Python, REST, MCP)** | **Free** (up to 5 papers/batch, zero sign-up) | Web Portfolio Audit: `https://newscience.ac/discoveries?utm_source=commercial_pack&utm_medium=pdf&utm_campaign=prejpm_2027_ndi_v254` | Python: `pip install -U newscience` (`v0.3.0`) | Official MCP: `ac.newscience/scientific-discovery-evaluator` (`v1.1.0`) |
-| **External Scientist Blind Concordance Audit (10 min)** | **Open CC BY 4.0** (zero sign-up) | Domain PhD/MD scientists across all 8 disciplines can benchmark 2 blinded subfield cases at `https://newscience.ac/validation?utm_source=commercial_pack&utm_medium=pdf&utm_campaign=prejpm_2027_ndi_v254` (`doi:10.17605/OSF.IO/9ER4V`) |
+**Now:** AUROC 0.86 on 261 papers. It does not predict.
 
----
+**Replaces:** 0.9881, 0.9791, 0.9789, 0.9716, 0.9688, 0.9582, 0.9478 and 0.9289, and false alarms cut from 35% to 15%. Also 0.9054, 0.8926, 0.8507, 0.8381 and 0.8056.
 
-## 4. Commercial IP Boundary & Governance
+The first group was measured on the same 219 papers the score was calibrated on, so those figures were too high. The second group came from earlier versions or smaller sets of papers, and some were described as working on the day a paper appears. The 261 papers were not among the 219. The score reads what other scientists have since published about a claim. On 420 biomedical papers retracted in November and December 2026, next to 420 random papers and scored only on what was public on 31 October 2026, it reached 0.54. Publication counts reached 0.64 and one plain question to an AI model about the abstract reached 0.80.
 
-NewScience publishes aggregate out-of-sample benchmarks, open CC BY 4.0 blinded validation kits, and live reproducible API interfaces while retaining proprietary calibrated feature weights, scoring formulas, normalization constants, and private sealed backtest case lists as protected intellectual property of **O-mega Enterprise, Inc.** (Delaware file `5303497`). This document is research infrastructure documentation and is not investment or medical advice.
+## Does a whole set of papers hold up?
+
+**Now:** AUROC 0.74 on 206 sets of papers. It predicts no better than simple counts.
+
+**Replaces:** 0.8533 on 30 sets, 0.8234 on 94 sets, 0.7622 on 48 clinical sets, and p-values said to show it beats citation counts and journal rank.
+
+By group it reads 0.85 for 94 commercial portfolios, 0.75 for 64 sets without clinical trials and 0.73 for 48 clinical sets. On 400 sets of five biomedical papers, half of them made up of papers retracted later, it reached 0.86, publication counts 0.85 and one plain question to an AI model 0.97.
+
+## Can it find a real error in the full text of a paper?
+
+**Now:** It named the error in 25 to 34 of 120 new papers
+
+**Replaces:** 28 of 47 papers, AUROC 0.8019, and agreement between two AI judges of 0.9804.
+
+The earlier run was smaller and used a larger model than the one our product runs. The new run covers 120 arXiv papers whose authors reported a real error in November or December 2026. Two AI judges, working blind, counted 34 and 25 exact matches. As a score for telling these papers from 120 similar ones it reached 0.64, where one plain question to the same AI model reached 0.69.
+
+## Will a study replicate?
+
+**Now:** AUROC 0.68 on 212 replications, the same as one plain question
+
+**Replaces:** 0.74.
+
+The earlier figure did not repeat when we ran the live version again. One plain question to the same AI model also reached 0.68. On the 94 studies the model showed no memory of, our reading reached 0.63.
+
+## How to use this
+
+What this means if you are preparing for the J.P. Morgan Healthcare Conference: use these scores as a reason to look closer at a trial or a paper, never as a forecast. Our conference schedule, FDA dates, trial records and fund holdings come straight from company, FDA, registry and SEC sources and do not depend on any of these scores.
+
+The current figures are always at https://newscience.ac/validation. Questions: hello@newscience.ac
+
+NewScience is operated by O-mega Enterprise, Inc., United States. CC BY 4.0. This is not investment or medical advice.

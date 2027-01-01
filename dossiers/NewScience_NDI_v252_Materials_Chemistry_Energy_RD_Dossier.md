@@ -1,49 +1,57 @@
-# NDI v2.5.2 Commercial R&D Proof Dossier: Materials, Chemistry & Energy Discovery Verification
+# Withdrawn on 1 January 2027
 
-**Publisher:** NewScience (`https://newscience.ac`) | Operated by O-mega Enterprise, Inc. (United States) | Contact: `hello@newscience.ac`  
-**Intended Audience:** Materials science, chemistry, battery, catalysis, climate, and energy R&D teams and corporate scouting groups  
-**Release & Open Validation Links:** NDI v2.5.2 (Dec 31, 2026) | Pre-Registered Protocol `NDI-BC-2026-01` (`doi:10.17605/OSF.IO/9ER4V`) | Zenodo Kit (`doi:10.5281/zenodo.25804151`) | MetaArXiv Preprint (`https://osf.io/preprints/metaarxiv/akrx3_v1`)
+This file held the NewScience dossier for materials, chemistry and energy R&D of 31 December 2026. Several of its figures did not hold up when we tested our scores again on 1 January 2027, so it is withdrawn. Please do not use or quote them. The corrected results below replace it.
 
-## 1. The Diligence Failure Mode
-Corporate materials, chemistry, and energy R&D scouts face a surge of AI-predicted crystal structures, autonomous-synthesis claims, and early preprints whose computational benchmarks fail physical synthesis or independent replication. Published audits in Chemistry of Materials (Cheetham & Seshadri, 2024) and Chem (Leeman et al., 2024) demonstrated that high-profile AI materials claims can accumulate hundreds of citations while failing stability, novelty, and synthesis checks. Simultaneously, brand-new ChemRxiv and arXiv preprints frequently lack indexed reference graphs on Day 0, breaking standard automated triage.
+This sheet replaces the figures in every NewScience proof pack and dossier dated December 2026.
 
-## 2. Verified NDI v2.5.2 Empirical Proof (Zero Private Weights Exposed)
-NewScience NDI v2.5.2 separates independently corroborated discoveries from overstated or unindexed claims without relying on LLM pretraining memory (where frontier models recognized 136 of 137, or 99.3%, of de-identified famous papers). On strictly unseen 8-discipline benchmarks (N = 261), NDI v2.5.2 reached 0.8599 AUROC (p < 0.0001; Brier 0.1699), lifted strictly preprint-masked Day-0 evaluation (Cohort D, N = 80, zero citations, zero journal IF, zero indexed references) from 0.5381 to 0.8056 AUROC (+0.2673, p < 0.0001), and recovered live ChemRxiv and arXiv reference lineage.
+On 1 January 2027 we tested our own scores again, on outcomes that came after the cut-off date, next to simple publication counts and one plain question to an AI model. Several figures we had published or sent in December 2026 did not hold up. This sheet replaces them. If you have one of our December proof packs, dossiers, articles or letters, please use the figures here.
 
-| Benchmark Cohort | Scope | Headline Result | Key Verification Signal |
-|---|---|---|---|
-| **Combined Strictly Unseen OOS (8 Disciplines)** | N = 261 (zero training overlap) | **0.8599 AUROC** | +0.0765 vs prior release (95% CI [+0.0478, +0.1088], p < 0.0001); Brier 0.2403 -> 0.1699 |
-| **Cohort A: Mature Unretracted Disputed vs Landmarks** | N = 57 (34 disputed vs 23 breakthroughs) | **0.9054 AUROC** | 91.3% breakthrough recall (21/23), 0.0% breakthrough false direct-audit rate (0/23), Disputed FPR 23.5% (8/34) |
-| **Cohort D: Strictly Preprint-Masked Day-0** | N = 80 (0 cites, 0 IF, 0 indexed refs) | **0.8056 AUROC** | +0.2673 lift from 0.5381 (95% CI [+0.1641, +0.3606], p < 0.0001); Brier 0.4790 -> 0.2600 |
-| **LLM Memorization Leakage Audit (De-Identified)** | N = 219 cross-discipline papers | **99.3% leakage** | 136 of 137 famous papers recognized by frontier LLMs despite stripped titles, authors, venues, and 50+ entity names |
+AUROC is how often a score ranks a true case above a false one. 1.00 is perfect and 0.50 is a coin toss.
 
-## 3. Concrete Live Verification Evidence
+## Will a drug trial lead to FDA approval?
 
-| Failure Mode / Capability | Public Example | Verified NDI v2.5.2 Outcome |
-|---|---|---|
-| **Peer-Accepted Preprint Recovery via Published-DOI Bridge** | `arXiv:2612.46947 -> Phys. Rev. D (doi:10.1103/97vm-tftt)` | Recovered 65 verified Crossref references via native preprint-to-journal linking, lifting a collapsed score from 19.69 to 68.95 live. |
-| **ChemRxiv Unindexed Preprint Recovery** | `doi:10.26434/chemrxiv.15014763/v2` | Eliminated false zero-reference floor crush on unindexed chemistry preprints (resolved cleanly to 20.03 without inflating withdrawn claims). |
-| **Semantic-Scholar-Independent Physical-Science Refutation Audit** | `EDGES 21-cm (doi:10.1038/nature25792) & NGC1052-DF2 (doi:10.1038/nature25767)` | OpenCitations Index v2 + Meta v1 surfaced Hills 2018 (Nature), SARAS-3 2022 (Nature Astronomy), and Trujillo 2019 (MNRAS) live with zero Semantic Scholar dependency. |
-| **Withdrawn Preprint Catch Rate** | `2025-2026 withdrawn preprint cohort (e.g., arXiv:2612.24539)` | 15/15 withdrawn preprints flagged cleanly (arXiv:2612.24539 held at NDI 1.0) even when OpenAlex still reports them active. |
+**Now:** AUROC 0.69 for Phase 3 and 0.66 for Phase 2
 
-## 4. How Your Team Can Test & Integrate Today (Zero Auth Required)
+**Replaces:** 0.7836 for Phase 3 and 0.7155 for Phase 2. Also 0.7728, 0.7672 and 0.7637 for other cuts of the same test, and a 15.8x gap in approvals between the top and bottom groups (2.2% to 35.0%, or 3.3% to 40.4% outside Asia).
 
-1. Paste any ChemRxiv, arXiv, or journal DOI into https://newscience.ac/discoveries to check primary-artifact corroboration, 2-hop prior-work lineage, and citing-literature audits.
-2. Explore 360 API-verified 5-layer discoveries spanning Materials & Chemistry, Earth & Climate, Physics & Fusion, and 5 additional disciplines (100.00% 5-layer completeness).
-3. Benchmark NDI v2.5.2 blind against standard citation triage on Materials & Chemistry or Earth & Climate pairs in 10 minutes at https://newscience.ac/validation (OSF doi:10.17605/OSF.IO/9ER4V).
-4. Embed automated pre-licensing and R&D scouting checks via REST (POST https://newscience.ac/api/v1/evaluate-paper), Python (pip install newscience v0.2.0), Official MCP (ac.newscience/scientific-discovery-evaluator), or AWS Marketplace.
+The earlier test counted some older drugs as new and missed some approvals. The corrected test covers 847 new drugs in Phase 3 and 1,498 in Phase 2, in trials that started from 2016 to 2023, with approvals to the end of 2026. Outside Asia, the FDA approved 47% of the Phase 3 drugs the score ranked highest and 13% of those it ranked lowest. Two free facts, how many trials the sponsor ran before and whether there was an earlier Phase 2, do about as well (0.67). On 308 drugs that started Phase 3 from 2024 to mid 2025 the score read 0.51, with 14 approved so far.
 
-- **Live Paper Evaluator:** `https://newscience.ac/discoveries?utm_source=vertical_dossier&utm_medium=pdf&utm_campaign=ndi_v252_materials_chem_energy`
-- **Blinded 8-Discipline Validation Workbench:** `https://newscience.ac/validation?utm_source=vertical_dossier&utm_medium=pdf&utm_campaign=ndi_v252_materials_chem_energy`
-- **Pro & Institutional Plans:** `https://newscience.ac/pricing?utm_source=vertical_dossier&utm_medium=pdf&utm_campaign=ndi_v252_materials_chem_energy`
-- **AWS Marketplace (Institutional):** `https://aws.amazon.com/marketplace/pp/prodview-rtsgilmsydihm`
-- **Developer Interfaces:** REST `POST https://newscience.ac/api/v1/evaluate-paper` | PyPI `pip install newscience` (`v0.2.0`) | Official MCP `ac.newscience/scientific-discovery-evaluator` (`v1.0.0`)
+## Does one paper's claim hold up?
 
-## 5. IP Boundary & Open-Science Transparency
-NewScience publishes complete blinded evaluation kits (CC BY 4.0), live verifiable DOIs, and out-of-sample benchmark metrics while retaining calibrated server-side scoring weights, normalization constants, and internal model parameters as protected intellectual property of O-mega Enterprise, Inc.
+**Now:** AUROC 0.86 on 261 papers. It does not predict.
 
-## 6. Primary References
+**Replaces:** 0.9881, 0.9791, 0.9789, 0.9716, 0.9688, 0.9582, 0.9478 and 0.9289, and false alarms cut from 35% to 15%. Also 0.9054, 0.8926, 0.8507, 0.8381 and 0.8056.
 
-1. Cheetham, A. K., & Seshadri, R. (2024). Artificial Intelligence Driving Materials Discovery? Chem. Mater., 36(8), 3490-3495. doi:10.1021/acs.chemmater.4c00643
-2. Leeman, J. et al. (2024). Challenges in high-throughput inorganic materials prediction and autonomous synthesis. Chem, 10(6), 1656-1678. doi:10.1016/j.chempr.2024.02.011
-3. NewScience Pre-Registered Protocol NDI-BC-2026-01 (2026). OSF doi:10.17605/OSF.IO/9ER4V | Zenodo doi:10.5281/zenodo.25804151 | MetaArXiv https://osf.io/preprints/metaarxiv/akrx3_v1
+The first group was measured on the same 219 papers the score was calibrated on, so those figures were too high. The second group came from earlier versions or smaller sets of papers, and some were described as working on the day a paper appears. The 261 papers were not among the 219. The score reads what other scientists have since published about a claim. On 420 biomedical papers retracted in November and December 2026, next to 420 random papers and scored only on what was public on 31 October 2026, it reached 0.54. Publication counts reached 0.64 and one plain question to an AI model about the abstract reached 0.80.
+
+## Does a whole set of papers hold up?
+
+**Now:** AUROC 0.74 on 206 sets of papers. It predicts no better than simple counts.
+
+**Replaces:** 0.8533 on 30 sets, 0.8234 on 94 sets, 0.7622 on 48 clinical sets, and p-values said to show it beats citation counts and journal rank.
+
+By group it reads 0.85 for 94 commercial portfolios, 0.75 for 64 sets without clinical trials and 0.73 for 48 clinical sets. On 400 sets of five biomedical papers, half of them made up of papers retracted later, it reached 0.86, publication counts 0.85 and one plain question to an AI model 0.97.
+
+## Can it find a real error in the full text of a paper?
+
+**Now:** It named the error in 25 to 34 of 120 new papers
+
+**Replaces:** 28 of 47 papers, AUROC 0.8019, and agreement between two AI judges of 0.9804.
+
+The earlier run was smaller and used a larger model than the one our product runs. The new run covers 120 arXiv papers whose authors reported a real error in November or December 2026. Two AI judges, working blind, counted 34 and 25 exact matches. As a score for telling these papers from 120 similar ones it reached 0.64, where one plain question to the same AI model reached 0.69.
+
+## Will a study replicate?
+
+**Now:** AUROC 0.68 on 212 replications, the same as one plain question
+
+**Replaces:** 0.74.
+
+The earlier figure did not repeat when we ran the live version again. One plain question to the same AI model also reached 0.68. On the 94 studies the model showed no memory of, our reading reached 0.63.
+
+## How to use this
+
+What this means if you are preparing for the J.P. Morgan Healthcare Conference: use these scores as a reason to look closer at a trial or a paper, never as a forecast. Our conference schedule, FDA dates, trial records and fund holdings come straight from company, FDA, registry and SEC sources and do not depend on any of these scores.
+
+The current figures are always at https://newscience.ac/validation. Questions: hello@newscience.ac
+
+NewScience is operated by O-mega Enterprise, Inc., United States. CC BY 4.0. This is not investment or medical advice.
