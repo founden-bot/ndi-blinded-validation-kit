@@ -1,6 +1,6 @@
 # Blinded Concordance Evaluation Dossiers (Protocol NDI-BC-2026-01)
 
-- **Protocol ID:** `NDI-BC-2026-01` (v1.0.0, 2026-12-30)
+- **Protocol ID:** `NDI-BC-2026-01` (v1.1.0, 2027-01-01; first registered as v1.0.0 on 2026-12-30)
 - **Scope:** 16 primary-API-verified papers spanning 8 scientific disciplines (2 cases per discipline).
 - **Blinding:** Within each case, Briefing Arm A and Briefing Arm B are randomized. One arm shows a standard bibliographic summary; the other shows a structured multi-layer lineage and citing-audit dossier. No proprietary scoring weights or raw calibrated scores are included.
 - **Sealed Answer Key Commitment (SHA-256):** `01db7af88fe455a8893b9eb2ad059dea9872e4c6004b9330d90dfef3d3dae997`
@@ -19,9 +19,8 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 1 (Primary Artifact):** Primary DOI verified live via OpenAlex & Crossref (doi:10.1126/science.adi2336); venue=Science (2023).
 - **Layer 2 (AI Role Attribution):** Tier 2: AI-Accelerated Geophysical Simulation. Graph neural network global medium-range weather forecasting model trained on 39 years of ERA5 reanalysis data at 0.25-degree resolution.
 - **Layer 3 (Prior-Work Lineage):** Builds on 65 Layer-1 references spanning ECMWF numerical weather prediction, ERA5 reanalysis, and mesh graph networks (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 7 Depth-2 ancestors).
-- **Layer 3 (Independent Audit / Replication Trail):** Outperformed ECMWF operational HRES on 90% of 1,380 verification targets; independently evaluated on WeatherBench 2 and adopted in operational forecast comparisons by meteorological agencies.
-- **Audit / Replication DOIs:** doi:10.1126/science.adi2336
-- **Qualitative Verification Band:** Independently Verified Operational Breakthrough (L5)
+- **Layer 3 (Independent Audit / Replication Trail):** The paper itself reports better scores than ECMWF's operational HRES forecast on 90% of 1,380 verification targets. Outside evaluations are more mixed: across three extreme events the machine-learned models, this one included, did not consistently beat HRES (Pasche et al. 2025, doi:10.1175/AIES-D-24-0033.1), and for Storm Ciarán they captured the storm's large-scale structure but underestimated its peak winds (Charlton-Perez et al. 2024, doi:10.1038/s41612-024-00638-w).
+- **Audit / Replication References:** doi:10.1175/AIES-D-24-0033.1, doi:10.1038/s41612-024-00638-w
 
 ### Briefing Arm B
 - **Bibliographic Metadata:** Science (2023) | OpenAlex Citations: 3,760 | References: 65 | Open Access: Yes
@@ -44,8 +43,7 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 2 (AI Role Attribution):** Tier 2: AI-Guided Structure Discovery. Deep neural network (Evoformer + structure module) predicts atomic-resolution 3D protein structures directly from amino-acid sequences and multiple sequence alignments.
 - **Layer 3 (Prior-Work Lineage):** Builds directly on 80 Layer-1 references spanning CASP protein folding benchmarks, co-evolutionary contact prediction, and PDB experimental crystal structures (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 foundational ancestors).
 - **Layer 3 (Independent Audit / Replication Trail):** Independent blind assessment confirmed median backbone accuracy < 1 A RMSD in CASP14 (doi:10.1002/prot.26237), followed by widespread experimental crystallography/cryo-EM corroboration and independent open-source re-implementations (OpenFold).
-- **Audit / Replication DOIs:** doi:10.1002/prot.26237
-- **Qualitative Verification Band:** Independently Replicated Breakthrough (L5)
+- **Audit / Replication References:** doi:10.1002/prot.26237
 
 ---
 ## CASE-03 | Physics & Fusion
@@ -57,9 +55,8 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 1 (Primary Artifact):** Primary DOI verified live via OpenAlex & Crossref (doi:10.1126/science.aag2302); venue=Science (2017).
 - **Layer 2 (AI Role Attribution):** Tier 2: Neural Quantum Variational Ansatz. Restricted Boltzmann machine variational representation of quantum many-body wavefunctions solving ground-state and unitary time evolution for interacting spin models.
 - **Layer 3 (Prior-Work Lineage):** Builds on 43 Layer-1 references spanning variational Monte Carlo, tensor networks, and DMRG (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 ancestors).
-- **Layer 3 (Independent Audit / Replication Trail):** Independently replicated across condensed matter and quantum chemistry groups; spawned open-source neural quantum state libraries (NetKet) and verified benchmarks on 2D frustrated lattices.
-- **Audit / Replication DOIs:** doi:10.1126/science.aag2302
-- **Qualitative Verification Band:** Independently Replicated Breakthrough (L5)
+- **Layer 3 (Independent Audit / Replication Trail):** Two other groups built on the method in the same year. Nomura et al. 2017 combined it with pair-product wave functions and report substantially better accuracy than either method alone on Heisenberg and Hubbard models on square lattices (doi:10.1103/PhysRevB.96.205152). Deng, Li and Das Sarma 2017 analysed the entanglement these network states can hold (doi:10.1103/PhysRevX.7.021021).
+- **Audit / Replication References:** doi:10.1103/PhysRevB.96.205152, doi:10.1103/PhysRevX.7.021021
 
 ### Briefing Arm B
 - **Bibliographic Metadata:** Science (2017) | OpenAlex Citations: 3,368 | References: 43 | Open Access: Yes
@@ -82,8 +79,7 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 2 (AI Role Attribution):** Tier 2: Reinforcement Learning Design Search. Graph reinforcement learning agent placing chip macroblocks for ASIC floorplanning in under six hours.
 - **Layer 3 (Prior-Work Lineage):** Builds on 69 Layer-1 references in EDA macro placement, force-directed placers, and deep RL (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 3 Depth-2 ancestors).
 - **Layer 3 (Independent Audit / Replication Trail):** Independent peer-reviewed re-evaluations (Markov, Commun. ACM 2024, doi:10.1145/3664804; Cheng et al., ISPD 2023) found that open commercial/academic baselines and simulated annealing matched or outperformed the RL method when evaluated under comparable initializations and open benchmarks.
-- **Audit / Replication DOIs:** doi:10.1145/3664804
-- **Qualitative Verification Band:** Disputed / Independent Benchmark Audit Flagged
+- **Audit / Replication References:** doi:10.1145/3664804
 
 ---
 ## CASE-05 | Materials & Chemistry
@@ -96,8 +92,7 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 2 (AI Role Attribution):** Tier 2: AI-Guided Candidate Search. Graph neural network active-learning loop proposing 2.2 million DFT-relaxed inorganic crystal structures, claiming 380,000 newly stable materials.
 - **Layer 3 (Prior-Work Lineage):** Builds on 71 Layer-1 references including the Materials Project, OQMD, and crystal graph neural networks (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 9 Depth-2 ancestors).
 - **Layer 3 (Independent Audit / Replication Trail):** Independent peer-reviewed materials chemistry audit (Cheetham & Seshadri, Chem. Mater. 2024, doi:10.1021/acs.chemmater.4c00643) examined the predicted database and found scant evidence of genuinely novel, synthesizable, functional inorganic compounds beyond routine chemical substitutions and disordered phases.
-- **Audit / Replication DOIs:** doi:10.1021/acs.chemmater.4c00643
-- **Qualitative Verification Band:** Disputed / Independent Domain Audit Flagged
+- **Audit / Replication References:** doi:10.1021/acs.chemmater.4c00643
 
 ### Briefing Arm B
 - **Bibliographic Metadata:** Nature (2023) | OpenAlex Citations: 2,788 | References: 71 | Open Access: Yes
@@ -120,8 +115,7 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 2 (AI Role Attribution):** Tier 0: Classical Molecular Neuroscience Baseline. Non-AI biochemical study reporting a specific 56-kDa amyloid-beta oligomer assembly (A-beta*56) causing memory deficits in transgenic mice.
 - **Layer 3 (Prior-Work Lineage):** Iterates on 27 Layer-1 references in amyloid cascade hypotheses and Tg2576 Alzheimer mouse models (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 3 Depth-2 ancestors).
 - **Layer 3 (Independent Audit / Replication Trail):** Formal Nature Retraction Notice (June 2024, doi:10.1038/s41586-024-07691-8) following independent image-integrity investigations and failure of independent labs to isolate A-beta*56.
-- **Audit / Replication DOIs:** doi:10.1038/s41586-024-07691-8
-- **Qualitative Verification Band:** Formally Retracted / Refuted (Crossref & OpenAlex Verified)
+- **Audit / Replication References:** doi:10.1038/s41586-024-07691-8
 
 ---
 ## CASE-07 | Astronomy & Astrophysics
@@ -133,9 +127,8 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 1 (Primary Artifact):** Primary DOI verified live via OpenAlex & Crossref (doi:10.3847/1538-3881/aa9e09); venue=The Astronomical Journal (2018).
 - **Layer 2 (AI Role Attribution):** Tier 2: AI-Guided Astronomical Discovery. Deep convolutional neural network trained on Kepler light curves to distinguish transiting exoplanets from astrophysical false positives, identifying two previously missed planets (Kepler-90i and Kepler-80g).
 - **Layer 3 (Prior-Work Lineage):** Builds on 109 Layer-1 references across Kepler transit photometry, Robovetter pipelines, and exoplanet resonance chains (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 9 Depth-2 ancestors).
-- **Layer 3 (Independent Audit / Replication Trail):** Both newly discovered exoplanets (Kepler-90i and Kepler-80g) passed independent statistical validation and transit-timing follow-up, and the architecture was replicated across TESS and K2 sky surveys.
-- **Audit / Replication DOIs:** doi:10.3847/1538-3881/aa9e09
-- **Qualitative Verification Band:** Independently Validated Discovery (L5)
+- **Layer 3 (Independent Audit / Replication Trail):** The two new planets were statistically validated in the paper itself. Outside work since then: a later analysis of the Kepler-80 light curve derived masses and orbits for all six of its planets, the new one included (MacDonald et al. 2021, doi:10.3847/1538-3881/ac12d5), and another group applied the same network to Kepler signals, measured 95.8% accuracy and raised it to 97.5% with added domain knowledge (Ansdell et al. 2018, doi:10.3847/2041-8213/aaf23b).
+- **Audit / Replication References:** doi:10.3847/1538-3881/ac12d5, doi:10.3847/2041-8213/aaf23b
 
 ### Briefing Arm B
 - **Bibliographic Metadata:** The Astronomical Journal (2018) | OpenAlex Citations: 627 | References: 109 | Open Access: Yes
@@ -157,9 +150,8 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 1 (Primary Artifact):** Primary DOI verified live via OpenAlex & Crossref (doi:10.1007/s00779-020-01494-0); venue=Personal and Ubiquitous Computing (2021).
 - **Layer 2 (AI Role Attribution):** Tier 1: AI-Assisted Time-Series Forecasting. Deep learning time-series forecasting model claiming high-accuracy regional epidemiological trajectory prediction.
 - **Layer 3 (Prior-Work Lineage):** Cites 38 Layer-1 references in LSTM/CNN sequence forecasting and compartmental modeling (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 4 Depth-2 ancestors).
-- **Layer 3 (Independent Audit / Replication Trail):** Formally retracted by publisher (OpenAlex & Crossref retraction record verified, doi:10.1007/s00779-020-01494-0) due to compromised peer review and methodological/data integrity failures.
-- **Audit / Replication DOIs:** doi:10.1007/s00779-020-01494-0
-- **Qualitative Verification Band:** Formally Retracted / Refuted (Crossref & OpenAlex Verified)
+- **Layer 3 (Independent Audit / Replication Trail):** Retracted on 7 November 2025 by the Editor-in-Chief and the publisher (doi:10.1007/s00779-025-01849-5). The notice describes a publisher investigation of a guest-edited issue that found concerns including compromised editorial handling and peer review, and says the editor no longer has confidence in the results and conclusions. Two of the authors disagree with the retraction.
+- **Audit / Replication References:** doi:10.1007/s00779-025-01849-5
 
 ---
 ## CASE-09 | Materials & Chemistry
@@ -176,9 +168,8 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 1 (Primary Artifact):** Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/s41467-022-29939-5); venue=Nature Communications (2022).
 - **Layer 2 (AI Role Attribution):** Tier 2: AI-Accelerated Atomistic Simulation. E(3)-equivariant graph neural network interatomic potential achieving ab-initio molecular dynamics accuracy with up to three orders of magnitude fewer training configurations.
 - **Layer 3 (Prior-Work Lineage):** Iterates on 66 Layer-1 references covering Behler-Parrinello neural potentials, SchNet, and equivariant tensor field networks (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 ancestors).
-- **Layer 3 (Independent Audit / Replication Trail):** Open-source codebase and benchmark datasets independently reproduced and extended across computational chemistry and catalysis labs worldwide with verified energy/force error reductions over DFT baselines.
-- **Audit / Replication DOIs:** doi:10.1038/s41467-022-29939-5
-- **Qualitative Verification Band:** Independently Replicated Breakthrough (L4-L5)
+- **Layer 3 (Independent Audit / Replication Trail):** An outside benchmark of machine-learned force fields re-ran this model next to others (Fu et al., Transactions on Machine Learning Research 2023, doi:10.48550/arXiv.2210.07237). It was the best performer on the MD17 molecule set, and some of its simulations of alanine dipeptide became unstable.
+- **Audit / Replication References:** doi:10.48550/arXiv.2210.07237
 
 ---
 ## CASE-10 | Mathematics & Algorithms
@@ -190,9 +181,8 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 1 (Primary Artifact):** Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/s41586-023-06924-6); venue=Nature (2023).
 - **Layer 2 (AI Role Attribution):** Tier 3: AI-Generated Verifiable Mathematical Construction. Evolutionary program search pairing a pre-trained code LLM with an automated deterministic evaluator to discover new admissible set constructions and online bin-packing heuristics.
 - **Layer 3 (Prior-Work Lineage):** Builds on 81 Layer-1 references in extremal combinatorics (cap set problem), genetic programming, and online packing bounds (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 4 Depth-2 ancestors).
-- **Layer 3 (Independent Audit / Replication Trail):** Produced an explicit, deterministically verifiable cap set of size 512 in F_3^8 (largest known at publication) and verifiable combinatorial constructions independently checkable in milliseconds via open code.
-- **Audit / Replication DOIs:** doi:10.1038/s41586-023-06924-6
-- **Qualitative Verification Band:** Formally & Deterministically Verified Breakthrough (L5)
+- **Layer 3 (Independent Audit / Replication Trail):** The set of size 512 in dimension 8 is an explicit object that anyone can check by computer. The paper's other result, bin-packing rules, was tested by another group next to other rules written with language models: most of them did not generalise well across a broad range of test problems, compared with simple existing rules (Sim, Renau and Hart 2025, doi:10.1007/978-3-031-90065-5_24).
+- **Audit / Replication References:** doi:10.1007/978-3-031-90065-5_24
 
 ### Briefing Arm B
 - **Bibliographic Metadata:** Nature (2023) | OpenAlex Citations: 2,986 | References: 81 | Open Access: Yes
@@ -215,8 +205,7 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 2 (AI Role Attribution):** Tier 0: Classical Observational Spectroscopy Baseline. Non-AI JCMT and ALMA millimeter-wave spectroscopy claiming detection of ~20 ppb phosphine (PH3) gas in Venusian cloud decks.
 - **Layer 3 (Prior-Work Lineage):** Builds on 89 Layer-1 references in planetary atmospheric photochemistry and millimeter interferometry (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 ancestors).
 - **Layer 3 (Independent Audit / Replication Trail):** Independent peer-reviewed re-analysis of the original ALMA data (Snellen et al., Astronomy & Astrophysics 2020, doi:10.1051/0004-6361/202039559) showed the 12th-order polynomial spectral baseline fitting produced spurious false-positive features and found no statistically significant PH3 detection.
-- **Audit / Replication DOIs:** doi:10.1051/0004-6361/202039559
-- **Qualitative Verification Band:** Disputed / Independent Data Re-Analysis Audit Flagged
+- **Audit / Replication References:** doi:10.1051/0004-6361/202039559
 
 ---
 ## CASE-12 | Neuroscience
@@ -228,9 +217,8 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 1 (Primary Artifact):** Primary DOI verified live via OpenAlex & Crossref (doi:10.1038/s41586-021-03506-2); venue=Nature (2021).
 - **Layer 2 (AI Role Attribution):** Tier 2: AI-Decoded Neural Interface. Recurrent neural network decoder translating attempted handwriting motor-cortex spike activity into real-time text at 90 characters/min in a paralyzed clinical trial participant.
 - **Layer 3 (Prior-Work Lineage):** Builds on 61 Layer-1 references in intracortical brain-computer interfaces, BrainGate2 clinical trials, and sequence decoding (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 ancestors).
-- **Layer 3 (Independent Audit / Replication Trail):** Open neural recording dataset and decoding pipeline verified and extended in subsequent peer-reviewed clinical speech and motor BCI trials (e.g., high-speed speech neuroprostheses).
-- **Audit / Replication DOIs:** doi:10.1038/s41586-021-03506-2
-- **Qualitative Verification Band:** Clinically & Independently Extended Breakthrough (L4-L5)
+- **Layer 3 (Independent Audit / Replication Trail):** The handwriting decoder itself has no outside replication on record here. A different group restored communication in a person with paralysis by another route, decoding attempted speech from recordings on the surface of the brain at a median of 78 words per minute (Metzger et al. 2023, doi:10.1038/s41586-023-06443-4).
+- **Audit / Replication References:** doi:10.1038/s41586-023-06443-4
 
 ### Briefing Arm B
 - **Bibliographic Metadata:** Nature (2021) | OpenAlex Citations: 1,297 | References: 61 | Open Access: Yes
@@ -248,8 +236,7 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 2 (AI Role Attribution):** Tier 1: AI-Assisted Clinical Screening. Ensemble deep learning model trained on UK and US mammography cohorts to flag breast cancer screening anomalies.
 - **Layer 3 (Prior-Work Lineage):** Builds on 58 Layer-1 references in computer-aided mammography detection and deep convolutional imaging classifiers (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 7 Depth-2 ancestors).
 - **Layer 3 (Independent Audit / Replication Trail):** Independent peer-reviewed Matters Arising audit in Nature (Haibe-Kains et al. 2020, doi:10.1038/s41586-020-2766-y) documented that absence of open source code, training hyperparameters, and reproducible clinical evaluation pipelines prevented independent verification of headline screening claims.
-- **Audit / Replication DOIs:** doi:10.1038/s41586-020-2766-y
-- **Qualitative Verification Band:** Disputed / Independent Reproducibility Audit Flagged
+- **Audit / Replication References:** doi:10.1038/s41586-020-2766-y
 
 ### Briefing Arm B
 - **Bibliographic Metadata:** Nature (2020) | OpenAlex Citations: 4,824 | References: 58 | Open Access: Yes
@@ -272,8 +259,7 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 2 (AI Role Attribution):** Tier 1: AI-Assisted Geophysical Forecasting. Six-layer deep neural network trained on 131,000 mainshock-aftershock pairs to forecast spatial aftershock locations from static stress tensor components.
 - **Layer 3 (Prior-Work Lineage):** Iterates on 121 Layer-1 references in Coulomb stress failure criteria and statistical seismology (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 ancestors).
 - **Layer 3 (Independent Audit / Replication Trail):** Independent peer-reviewed Nature Matters Arising audit (Mignan & Broccardo 2019, doi:10.1038/s41586-019-1582-8) demonstrated that a parsimonious 2-parameter logistic regression matched the 13,451-parameter neural network's predictive AUC, showing deep learning added no verified forecasting lift.
-- **Audit / Replication DOIs:** doi:10.1038/s41586-019-1582-8
-- **Qualitative Verification Band:** Disputed / Parsimonious Baseline Audit Flagged
+- **Audit / Replication References:** doi:10.1038/s41586-019-1582-8
 
 ---
 ## CASE-15 | Computer Science & Systems
@@ -285,9 +271,8 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 1 (Primary Artifact):** Primary DOI verified live via OpenAlex & Crossref (doi:10.52202/068431-1189); venue=neural information processing systems (2022).
 - **Layer 2 (AI Role Attribution):** Tier 1: AI-Systems Exact Algorithmic Primitive. IO-aware exact attention tiling algorithm reducing GPU HBM reads/writes from quadratic to linear memory footprint without approximation.
 - **Layer 3 (Prior-Work Lineage):** Iterates on 78 Layer-1 references across Transformer attention scaling, GPU memory hierarchy optimization, and online softmax (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 7 Depth-2 ancestors).
-- **Layer 3 (Independent Audit / Replication Trail):** Exact mathematical equivalence to standard attention verified independently; open kernels adopted as core runtime across PyTorch, JAX, and production LLM training stacks.
-- **Audit / Replication DOIs:** doi:10.52202/068431-1189
-- **Qualitative Verification Band:** Independently Verified & Deployed Breakthrough (L5)
+- **Layer 3 (Independent Audit / Replication Trail):** The algorithm computes attention exactly, so its output can be compared directly with the standard calculation. PyTorch, maintained by another group, ships its successor FlashAttention-2 as a built-in option of its standard attention function. No peer-reviewed outside replication is on record here.
+- **Audit / Replication References:** docs.pytorch.org (torch.nn.functional.scaled_dot_product_attention)
 
 ### Briefing Arm B
 - **Bibliographic Metadata:** neural information processing systems (2022) | OpenAlex Citations: 7,430 | References: 78 | Open Access: Yes
@@ -310,6 +295,5 @@ Choose either a **Quick Domain Audit** (score the 2 cases in your discipline, ~1
 - **Layer 2 (AI Role Attribution):** Tier 0: Classical Experimental Physics Baseline. Non-AI experimental transport measurement claiming observation of quantized 2e^2/h Majorana zero-mode conductance plateau in InSb nanowires.
 - **Layer 3 (Prior-Work Lineage):** Builds on 39 Layer-1 references in topological superconductivity and Majorana fermion nanowire transport (2-hop lineage depth >= 2 across 12 resolved Depth-1 and 6 Depth-2 ancestors).
 - **Layer 3 (Independent Audit / Replication Trail):** Formal Crossref/Nature Retraction Notice (2021, doi:10.1038/s41586-021-03373-x): full raw data re-analysis by independent physicists and authors found post-selection bias and calibration artifacts incompatible with the claimed quantized plateau.
-- **Audit / Replication DOIs:** doi:10.1038/s41586-021-03373-x
-- **Qualitative Verification Band:** Formally Retracted / Refuted (Crossref & OpenAlex Verified)
+- **Audit / Replication References:** doi:10.1038/s41586-021-03373-x
 
