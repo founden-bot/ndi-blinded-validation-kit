@@ -1,5 +1,7 @@
 # NewScience Pre-Registered Blinded Concordance Evaluation Kit (`NDI-BC-2026-01`)
 
+[![PROSP-CAT-27 Zenodo DOI](https://img.shields.io/badge/PROSP--CAT--27%20DOI-10.5281%2Fzenodo.25888904-blue)](https://doi.org/10.5281/zenodo.25888904)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25866561.svg)](https://doi.org/10.5281/zenodo.25866561)
 
 
