@@ -1,6 +1,7 @@
 # NewScience Pre-Registered Blinded Concordance Evaluation Kit (`NDI-BC-2026-01`)
 
 [![PROSP-CAT-27 Zenodo DOI](https://img.shields.io/badge/PROSP--CAT--27%20DOI-10.5281%2Fzenodo.25888904-blue)](https://doi.org/10.5281/zenodo.25888904)
+- **PH23-CAT-27 Phase 2/3 Clinical Readout Replication (N = 380; 198 sponsor-disjoint blind TEST):** [PH23_CAT27_PROOF.md](PH23_CAT27_PROOF.md) (`+0.0581` blind TEST AUROC lift, `p = 0.049`; `81.8%` blind TEST failure PPV on strict prior drug termination; empirical PDUFA vs Phase 2/3 readout split applied to live JPM 2027 Catalyst risk tiers).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25866561.svg)](https://doi.org/10.5281/zenodo.25866561)
 
