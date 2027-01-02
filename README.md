@@ -2,6 +2,13 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25866561.svg)](https://doi.org/10.5281/zenodo.25866561)
 
+
+## 2 January 2027 Update: 1-Minute Online Blind Audit & Sealed Prospective 2027 Benchmark (`PROSP-CAT-27`)
+
+- **Take the 1-minute single-question blind audit online (no account required):** [https://newscience.ac/validation](https://newscience.ac/validation) (compare one blinded Arm A vs Arm B pair in 60 seconds; full 16-case multi-discipline protocol also available).
+- **Cryptographically Sealed Prospective 2027 Biotech Catalyst Benchmark (`PROSP-CAT-27`, T0 = 2027-01-02 UTC):** [PROSP_CAT27_COMMITMENT_2027_01_02.md](PROSP_CAT27_COMMITMENT_2027_01_02.md) locks **N = 120** strictly future 2027 FDA PDUFAs and Phase 2/3 readouts (`cohort SHA-256: 38043d7b17a78ba6869b6ebf93a77df186cdc9350fb4180d6e41af89b937101e`, `predictions SHA-256: 4c605186b99db5a7f4855a5d43231884e39e10fc9417f3c7a4da139b944c8ae4`) with frozen 2 Jan 2027 offline, live-web, and tiered frontier AI baselines for zero-memorization adjudication at Q1 2027, H1 2027, and FY 2027 checkpoints.
+- **SEC-CAT-27, CAT-27, and PRED-CAT-27 thin method proof:** [SEC_CAT27_AND_CAT27_PROOF.md](SEC_CAT27_AND_CAT27_PROOF.md).
+
 This repository packet contains the public, zero-leak evaluation materials for **Protocol NDI-BC-2026-01**: an independent blinded concordance study testing whether structured multi-layer prior-work lineage and citing-literature audit dossiers improve scientific diligence over standard bibliographic search across 8 scientific disciplines.
 
 **Version 1.1.1 (1 January 2027).** Version 1.1.1 replaces the figures for our own scores in Section 1 of the protocol, which were too high, and changes nothing else. Version 1.1.0 was amended before any rating was received: the briefings no longer state our own verdict, and eight dossiers cite outside sources instead of the paper itself. Section 7 of the protocol lists every change.
