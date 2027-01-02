@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "newscience-scientific-discovery": {
+      "url": "https://newscience.ac/api/mcp/scientific-discovery",
+      "tools": ["check_materials_diligence", "evaluate_paper", "evaluate_portfolio"]
+    }
+  }
+}
